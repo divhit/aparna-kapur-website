@@ -16,7 +16,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Marpole Vancouver Homes for Sale | Prices & Area Guide",
   description:
-    "Marpole homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.08M, -10.4% year over year, plus schools, transit, and local detail.",
+    "Marpole homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.07M, -7.3% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Marpole Vancouver real estate",
     "Marpole homes for sale",
@@ -32,12 +32,12 @@ const faqs = [
   {
     question: "What is the average home price in Marpole, Vancouver?",
     answer:
-      "The GVR MLS® HPI composite benchmark for Marpole is $1.11M (July 2026). Condos average around $683K. Townhouse and detached benchmarks vary widely with limited HPI coverage at the neighbourhood level. For a detailed pricing breakdown and current listings, contact Aparna Kapur at 604-612-7694 — she specializes in Vancouver's south-side neighbourhoods and can provide up-to-date market analysis.",
+      "The GVR MLS® HPI composite benchmark for Marpole is $1.07M (October 2026). Condos average around $669K. Townhouse and detached benchmarks vary widely with limited HPI coverage at the neighbourhood level. For a detailed pricing breakdown and current listings, contact Aparna Kapur at 604-612-7694 — she specializes in Vancouver's south-side neighbourhoods and can provide up-to-date market analysis.",
   },
   {
     question: "Is Marpole a good neighbourhood to buy in?",
     answer:
-      "Yes — Marpole is one of the best values on Vancouver's west side. At $1.11M benchmark, it is well below Oakridge ($1.47M), Kerrisdale ($2.01M), and South Cambie ($1.45M). The neighbourhood offers Canada Line access at Marine Drive station, a vibrant Marine Drive shopping corridor, generous parks like Marpole Park and Winona Park, and a community plan bringing new density and amenities. Its affordability relative to neighbouring west-side areas makes it a compelling choice for long-term appreciation.",
+      "Yes — Marpole is one of the best values on Vancouver's west side. At $1.07M benchmark, it is well below Oakridge ($1.40M), Kerrisdale ($1.92M), and South Cambie ($1.39M). The neighbourhood offers Canada Line access at Marine Drive station, a vibrant Marine Drive shopping corridor, generous parks like Marpole Park and Winona Park, and a community plan bringing new density and amenities. Its affordability relative to neighbouring west-side areas makes it a compelling choice for long-term appreciation.",
   },
   {
     question: "What transit is near Marpole?",
@@ -75,14 +75,20 @@ export default async function MarpolePage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: "url('https://images.pexels.com/photos/1417252/pexels-photo-1417252.jpeg?auto=compress&cs=tinysrgb&w=1920&h=800&fit=crop')",
+            backgroundImage:
+              "url('https://images.pexels.com/photos/1417252/pexels-photo-1417252.jpeg?auto=compress&cs=tinysrgb&w=1920&h=800&fit=crop')",
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-r from-teal-950/90 via-teal-950/75 to-teal-950/50" />
         </div>
         <div className="relative max-w-7xl mx-auto px-6">
           <div className="flex items-center gap-2 text-sm text-teal-300/70 mb-4">
-            <Link href="/neighborhoods" className="hover:text-teal-200 transition-colors">Neighborhoods</Link>
+            <Link
+              href="/neighborhoods"
+              className="hover:text-teal-200 transition-colors"
+            >
+              Neighborhoods
+            </Link>
             <span>/</span>
             <span className="text-teal-200">Marpole</span>
           </div>
@@ -102,7 +108,9 @@ export default async function MarpolePage() {
             <div className="lg:col-span-3">
               <div className="grid grid-cols-3 gap-6 max-w-2xl">
                 <div>
-                  <p className="font-serif text-2xl text-teal-700">{NEIGHBOURHOODS["marpole"].avgPrice}</p>
+                  <p className="font-serif text-2xl text-teal-700">
+                    {NEIGHBOURHOODS["marpole"].avgPrice}
+                  </p>
                   <p className="text-xs text-warm-500 mt-1">Benchmark Price</p>
                 </div>
                 <div>
@@ -181,16 +189,33 @@ export default async function MarpolePage() {
               {/* Overview */}
               <section className="mb-16">
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Marpole is one of Vancouver&apos;s oldest neighborhoods, with roots in the 1870s as a fishing and lumber hub along the Fraser River. At the city&apos;s southern tip, it sits between the core and Richmond/YVR, bounded by 57th Avenue, the Fraser River, Oak Street, and Celtic Avenue.
+                  Marpole is one of Vancouver&apos;s oldest neighborhoods, with
+                  roots in the 1870s as a fishing and lumber hub along the
+                  Fraser River. At the city&apos;s southern tip, it sits between
+                  the core and Richmond/YVR, bounded by 57th Avenue, the Fraser
+                  River, Oak Street, and Celtic Avenue.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  The streets hold post-war bungalows, early 20th-century character homes, and a growing number of modern condos and townhomes. The Marpole Community Plan guides densification along major corridors while preserving the quiet, family-friendly interior streets.
+                  The streets hold post-war bungalows, early 20th-century
+                  character homes, and a growing number of modern condos and
+                  townhomes. The Marpole Community Plan guides densification
+                  along major corridors while preserving the quiet,
+                  family-friendly interior streets.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  At $1.11M benchmark, Marpole is well below Oakridge ($1.47M), Kerrisdale ($2.01M), and South Cambie ($1.45M). With Marine Drive SkyTrain, proximity to YVR, and growing shops and restaurants, it is attracting savvy buyers and investors.
+                  At $1.07M benchmark, Marpole is well below Oakridge ($1.40M),
+                  Kerrisdale ($1.92M), and South Cambie ($1.39M). With Marine
+                  Drive SkyTrain, proximity to YVR, and growing shops and
+                  restaurants, it is attracting savvy buyers and investors.
                 </p>
                 <p className="text-warm-600 leading-relaxed">
-                  <Link href="/buying/search" className="text-teal-700 underline underline-offset-2 hover:text-teal-900 transition-colors">Browse current Marpole listings</Link> to see what is available right now.
+                  <Link
+                    href="/buying/search"
+                    className="text-teal-700 underline underline-offset-2 hover:text-teal-900 transition-colors"
+                  >
+                    Browse current Marpole listings
+                  </Link>{" "}
+                  to see what is available right now.
                 </p>
               </section>
 
@@ -212,17 +237,37 @@ export default async function MarpolePage() {
                   Living in Marpole
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Marpole is warm and unpretentious. Families put down roots, neighbors know each other, and the pace is slower than areas closer to downtown. The community is diverse, with longtime European residents alongside South and East Asian arrivals, creating a cultural mix that shapes the food, festivals, and daily rhythm.
+                  Marpole is warm and unpretentious. Families put down roots,
+                  neighbors know each other, and the pace is slower than areas
+                  closer to downtown. The community is diverse, with longtime
+                  European residents alongside South and East Asian arrivals,
+                  creating a cultural mix that shapes the food, festivals, and
+                  daily rhythm.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Housing reflects Marpole&apos;s layered history: maintained 1940s and 1950s bungalows on generous lots, mid-century ranchers with mature gardens, and newer low-rise apartments and townhomes. This mix gives visual variety that more homogeneous neighborhoods lack.
+                  Housing reflects Marpole&apos;s layered history: maintained
+                  1940s and 1950s bungalows on generous lots, mid-century
+                  ranchers with mature gardens, and newer low-rise apartments
+                  and townhomes. This mix gives visual variety that more
+                  homogeneous neighborhoods lack.
                 </p>
-                <h3 className="font-serif text-xl text-teal-900 mt-8 mb-3">A Day in Marpole</h3>
+                <h3 className="font-serif text-xl text-teal-900 mt-8 mb-3">
+                  A Day in Marpole
+                </h3>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Coffee and pastries on Granville Street. Walk the kids to David Lloyd George Elementary, then Canada Line to your downtown office in 20 minutes. Groceries from the neighborhood&apos;s Asian supermarkets or farmers&apos; market. Weekends: Fraser River Trail bike rides, Marpole Park, or a ten-minute drive to Richmond for some of North America&apos;s best dim sum.
+                  Coffee and pastries on Granville Street. Walk the kids to
+                  David Lloyd George Elementary, then Canada Line to your
+                  downtown office in 20 minutes. Groceries from the
+                  neighborhood&apos;s Asian supermarkets or farmers&apos;
+                  market. Weekends: Fraser River Trail bike rides, Marpole Park,
+                  or a ten-minute drive to Richmond for some of North
+                  America&apos;s best dim sum.
                 </p>
                 <p className="text-warm-600 leading-relaxed">
-                  Marpole is closer to YVR than almost anywhere in Vancouver, ideal for frequent travelers. Richmond&apos;s shopping and dining are minutes away via the Oak Street or Arthur Laing bridges. Yet you come home to quiet, leafy streets.
+                  Marpole is closer to YVR than almost anywhere in Vancouver,
+                  ideal for frequent travelers. Richmond&apos;s shopping and
+                  dining are minutes away via the Oak Street or Arthur Laing
+                  bridges. Yet you come home to quiet, leafy streets.
                 </p>
               </section>
 
@@ -232,30 +277,59 @@ export default async function MarpolePage() {
                   Marpole Real Estate Market
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Marpole offers a broad spectrum of housing options, making it accessible to everyone from first-time buyers to families seeking a detached home:
+                  Marpole offers a broad spectrum of housing options, making it
+                  accessible to everyone from first-time buyers to families
+                  seeking a detached home:
                 </p>
                 <div className="space-y-4 mb-6">
                   {[
-                    { type: "Condominiums", range: "$450K - $850K", desc: "Modern low-rise and mid-rise units, many walkable to Marine Drive SkyTrain. GVR benchmark: $709K. Popular with first-time buyers and investors." },
-                    { type: "Townhomes", range: "$1.2M - $1.8M", desc: "Newer developments along Cambie and Granville. GVR benchmark: $1.49M. Popular with growing families." },
-                    { type: "Detached Homes", range: "$1.8M - $3.0M+", desc: "Character bungalows to newer custom builds. GVR benchmark: $2.12M. Lot sizes often generous compared to other west-side areas." },
+                    {
+                      type: "Condominiums",
+                      range: "$450K - $850K",
+                      desc: "Modern low-rise and mid-rise units, many walkable to Marine Drive SkyTrain. GVR benchmark: $669K. Popular with first-time buyers and investors.",
+                    },
+                    {
+                      type: "Townhomes",
+                      range: "$1.2M - $1.8M",
+                      desc: "Newer developments along Cambie and Granville. GVR benchmark: $1.35M. Popular with growing families.",
+                    },
+                    {
+                      type: "Detached Homes",
+                      range: "$1.8M - $3.0M+",
+                      desc: "Character bungalows to newer custom builds. GVR benchmark: $1.93M. Lot sizes often generous compared to other west-side areas.",
+                    },
                   ].map((item) => (
-                    <div key={item.type} className="bg-warm-50 rounded-xl p-5 border-l-4 border-teal-500">
+                    <div
+                      key={item.type}
+                      className="bg-warm-50 rounded-xl p-5 border-l-4 border-teal-500"
+                    >
                       <div className="flex flex-wrap items-baseline gap-x-3 mb-1">
-                        <h4 className="font-medium text-teal-950">{item.type}</h4>
-                        <span className="font-serif text-teal-700">{item.range}</span>
+                        <h4 className="font-medium text-teal-950">
+                          {item.type}
+                        </h4>
+                        <span className="font-serif text-teal-700">
+                          {item.range}
+                        </span>
                       </div>
                       <p className="text-sm text-warm-600">{item.desc}</p>
                     </div>
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  GVR MLS® HPI composite benchmark: $1.11M (July 2026, -10.4% YoY). Strong value versus Oakridge ($1.43M) and Kerrisdale ($1.96M). Improving amenities and transit make it one of the most-watched neighborhoods among investors.
+                  GVR MLS® HPI composite benchmark: $1.07M (October 2026, -7.3%
+                  YoY). Strong value versus Oakridge ($1.40M) and Kerrisdale
+                  ($1.92M). Improving amenities and transit make it one of the
+                  most-watched neighborhoods among investors.
                 </p>
                 <div className="bg-teal-50 rounded-2xl p-6 border border-teal-100">
-                  <p className="text-sm font-semibold text-teal-900 mb-2">Investment Outlook</p>
+                  <p className="text-sm font-semibold text-teal-900 mb-2">
+                    Investment Outlook
+                  </p>
                   <p className="text-sm text-teal-800/80">
-                    The Marpole Community Plan is unlocking development along Cambie, Granville, and SW Marine Drive. As density and amenities grow, values should appreciate. Proximity to the Canada Line and YVR provides a durable demand floor.
+                    The Marpole Community Plan is unlocking development along
+                    Cambie, Granville, and SW Marine Drive. As density and
+                    amenities grow, values should appreciate. Proximity to the
+                    Canada Line and YVR provides a durable demand floor.
                   </p>
                 </div>
               </section>
@@ -266,30 +340,61 @@ export default async function MarpolePage() {
                   Getting Around
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-6">
-                  Marpole&apos;s southern location and strong transit connections make it surprisingly well-connected:
+                  Marpole&apos;s southern location and strong transit
+                  connections make it surprisingly well-connected:
                 </p>
                 <div className="space-y-4 mb-6">
                   {[
-                    { mode: "SkyTrain", detail: "Marine Drive station: downtown in 20 min, YVR in 7 min. Langara-49th station also accessible at the neighbourhood's northern edge." },
-                    { mode: "Bus", detail: "Frequent service on Granville (10), Marine Drive (100), Cambie (15), and Oak (17). The #10 connects to downtown and Granville Island." },
-                    { mode: "Cycling", detail: "Ontario Street and Heather Street bike routes serve the east side. The Arbutus Greenway runs nearby. Fraser River Trail offers scenic riding." },
-                    { mode: "Driving", detail: "Granville, Oak, and Cambie streets head north. Arthur Laing Bridge to YVR; Oak Street Bridge to Richmond and Highway 99 south." },
+                    {
+                      mode: "SkyTrain",
+                      detail:
+                        "Marine Drive station: downtown in 20 min, YVR in 7 min. Langara-49th station also accessible at the neighbourhood's northern edge.",
+                    },
+                    {
+                      mode: "Bus",
+                      detail:
+                        "Frequent service on Granville (10), Marine Drive (100), Cambie (15), and Oak (17). The #10 connects to downtown and Granville Island.",
+                    },
+                    {
+                      mode: "Cycling",
+                      detail:
+                        "Ontario Street and Heather Street bike routes serve the east side. The Arbutus Greenway runs nearby. Fraser River Trail offers scenic riding.",
+                    },
+                    {
+                      mode: "Driving",
+                      detail:
+                        "Granville, Oak, and Cambie streets head north. Arthur Laing Bridge to YVR; Oak Street Bridge to Richmond and Highway 99 south.",
+                    },
                   ].map((item) => (
                     <div key={item.mode} className="flex gap-4">
                       <div className="w-10 h-10 rounded-lg bg-teal-50 flex items-center justify-center shrink-0 mt-0.5">
-                        <svg className="w-5 h-5 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <svg
+                          className="w-5 h-5 text-teal-600"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                          />
                         </svg>
                       </div>
                       <div>
-                        <p className="text-sm font-semibold text-teal-950">{item.mode}</p>
+                        <p className="text-sm font-semibold text-teal-950">
+                          {item.mode}
+                        </p>
                         <p className="text-sm text-warm-600">{item.detail}</p>
                       </div>
                     </div>
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  YVR is just two SkyTrain stops or a 10-minute drive away. Few Vancouver neighborhoods match this airport proximity, making Marpole popular with frequent travelers.
+                  YVR is just two SkyTrain stops or a 10-minute drive away. Few
+                  Vancouver neighborhoods match this airport proximity, making
+                  Marpole popular with frequent travelers.
                 </p>
               </section>
 
@@ -299,23 +404,47 @@ export default async function MarpolePage() {
                   Parks
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Marpole offers residents a generous amount of green space, from pocket parks to the expansive Fraser River waterfront:
+                  Marpole offers residents a generous amount of green space,
+                  from pocket parks to the expansive Fraser River waterfront:
                 </p>
                 <div className="bg-warm-50 rounded-xl p-5 space-y-4 mb-6">
                   {[
-                    { name: "Marpole Park", desc: "Sports fields, playground, tennis courts, and a community centre with programs for all ages. Hub for youth sports and community events." },
-                    { name: "Winona Park", desc: "Mature trees, walking paths, playground, and open green space. Popular with dog walkers and young families." },
-                    { name: "Oak Park", desc: "Sports facilities, wading pool, playground, picnic areas, and community gardens." },
-                    { name: "Fraser River Trail", desc: "Waterfront trail along the Fraser River's north arm with views, birdwatching, cycling, and walking. Connects to the regional trail network." },
+                    {
+                      name: "Marpole Park",
+                      desc: "Sports fields, playground, tennis courts, and a community centre with programs for all ages. Hub for youth sports and community events.",
+                    },
+                    {
+                      name: "Winona Park",
+                      desc: "Mature trees, walking paths, playground, and open green space. Popular with dog walkers and young families.",
+                    },
+                    {
+                      name: "Oak Park",
+                      desc: "Sports facilities, wading pool, playground, picnic areas, and community gardens.",
+                    },
+                    {
+                      name: "Fraser River Trail",
+                      desc: "Waterfront trail along the Fraser River's north arm with views, birdwatching, cycling, and walking. Connects to the regional trail network.",
+                    },
                   ].map((park, i, arr) => (
-                    <div key={park.name} className={i < arr.length - 1 ? "pb-4 border-b border-warm-200" : ""}>
-                      <h4 className="font-medium text-teal-950 mb-1">{park.name}</h4>
+                    <div
+                      key={park.name}
+                      className={
+                        i < arr.length - 1
+                          ? "pb-4 border-b border-warm-200"
+                          : ""
+                      }
+                    >
+                      <h4 className="font-medium text-teal-950 mb-1">
+                        {park.name}
+                      </h4>
                       <p className="text-sm text-warm-600">{park.desc}</p>
                     </div>
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  The Community Plan calls for new pocket parks, improved pedestrian connections to the Fraser River, and enhanced facilities as the neighborhood grows.
+                  The Community Plan calls for new pocket parks, improved
+                  pedestrian connections to the Fraser River, and enhanced
+                  facilities as the neighborhood grows.
                 </p>
               </section>
 
@@ -325,45 +454,130 @@ export default async function MarpolePage() {
                   Education
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-6">
-                  Marpole is home to well-regarded public schools and is within reach of several private and post-secondary options:
+                  Marpole is home to well-regarded public schools and is within
+                  reach of several private and post-secondary options:
                 </p>
                 <div className="mb-6">
-                  <h3 className="font-serif text-lg text-teal-900 mb-3">Public Schools</h3>
+                  <h3 className="font-serif text-lg text-teal-900 mb-3">
+                    Public Schools
+                  </h3>
                   <div className="bg-warm-50 rounded-xl p-4 space-y-3">
                     {[
-                      { name: "David Lloyd George Elementary", type: "K-7 Public", detail: "Strong academics, French Immersion, and a diverse student body." },
-                      { name: "Sir Wilfrid Laurier Elementary", type: "K-7 Public", detail: "Inclusive community with enrichment programs and extracurriculars." },
-                      { name: "J.W. Sexsmith Elementary", type: "K-7 Public", detail: "Serves eastern Marpole with strong community engagement." },
-                      { name: "Sir Winston Churchill Secondary", type: "8-12 Public", detail: "At the Oakridge-Marpole border. Ranked among Vancouver's top public secondaries for academics, athletics, and arts." },
+                      {
+                        name: "David Lloyd George Elementary",
+                        type: "K-7 Public",
+                        detail:
+                          "Strong academics, French Immersion, and a diverse student body.",
+                      },
+                      {
+                        name: "Sir Wilfrid Laurier Elementary",
+                        type: "K-7 Public",
+                        detail:
+                          "Inclusive community with enrichment programs and extracurriculars.",
+                      },
+                      {
+                        name: "J.W. Sexsmith Elementary",
+                        type: "K-7 Public",
+                        detail:
+                          "Serves eastern Marpole with strong community engagement.",
+                      },
+                      {
+                        name: "Sir Winston Churchill Secondary",
+                        type: "8-12 Public",
+                        detail:
+                          "At the Oakridge-Marpole border. Ranked among Vancouver's top public secondaries for academics, athletics, and arts.",
+                      },
                     ].map((school, i, arr) => (
-                      <div key={school.name} className={`flex items-start gap-3 ${i < arr.length - 1 ? "pb-3 border-b border-warm-200" : ""}`}>
-                        <svg className="w-5 h-5 text-teal-600 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14l9-5-9-5-9 5 9 5z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                      <div
+                        key={school.name}
+                        className={`flex items-start gap-3 ${i < arr.length - 1 ? "pb-3 border-b border-warm-200" : ""}`}
+                      >
+                        <svg
+                          className="w-5 h-5 text-teal-600 mt-0.5 shrink-0"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M12 14l9-5-9-5-9 5 9 5z"
+                          />
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"
+                          />
                         </svg>
                         <div>
-                          <p className="text-sm font-medium text-teal-950">{school.name} <span className="font-normal text-warm-500">({school.type})</span></p>
-                          <p className="text-sm text-warm-600">{school.detail}</p>
+                          <p className="text-sm font-medium text-teal-950">
+                            {school.name}{" "}
+                            <span className="font-normal text-warm-500">
+                              ({school.type})
+                            </span>
+                          </p>
+                          <p className="text-sm text-warm-600">
+                            {school.detail}
+                          </p>
                         </div>
                       </div>
                     ))}
                   </div>
                 </div>
                 <div className="mb-6">
-                  <h3 className="font-serif text-lg text-teal-900 mb-3">Post-Secondary &amp; Nearby Options</h3>
+                  <h3 className="font-serif text-lg text-teal-900 mb-3">
+                    Post-Secondary &amp; Nearby Options
+                  </h3>
                   <div className="bg-warm-50 rounded-xl p-4 space-y-3">
                     {[
-                      { name: "Langara College", type: "Post-Secondary", detail: "At 49th and Cambie, serving 23,000+ students with university transfer, career training, and continuing studies." },
-                      { name: "BCIT Aerospace Campus", type: "Post-Secondary", detail: "Near the Richmond border, offering specialized technical training." },
+                      {
+                        name: "Langara College",
+                        type: "Post-Secondary",
+                        detail:
+                          "At 49th and Cambie, serving 23,000+ students with university transfer, career training, and continuing studies.",
+                      },
+                      {
+                        name: "BCIT Aerospace Campus",
+                        type: "Post-Secondary",
+                        detail:
+                          "Near the Richmond border, offering specialized technical training.",
+                      },
                     ].map((school, i, arr) => (
-                      <div key={school.name} className={`flex items-start gap-3 ${i < arr.length - 1 ? "pb-3 border-b border-warm-200" : ""}`}>
-                        <svg className="w-5 h-5 text-teal-600 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14l9-5-9-5-9 5 9 5z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                      <div
+                        key={school.name}
+                        className={`flex items-start gap-3 ${i < arr.length - 1 ? "pb-3 border-b border-warm-200" : ""}`}
+                      >
+                        <svg
+                          className="w-5 h-5 text-teal-600 mt-0.5 shrink-0"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M12 14l9-5-9-5-9 5 9 5z"
+                          />
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"
+                          />
                         </svg>
                         <div>
-                          <p className="text-sm font-medium text-teal-950">{school.name} <span className="font-normal text-warm-500">({school.type})</span></p>
-                          <p className="text-sm text-warm-600">{school.detail}</p>
+                          <p className="text-sm font-medium text-teal-950">
+                            {school.name}{" "}
+                            <span className="font-normal text-warm-500">
+                              ({school.type})
+                            </span>
+                          </p>
+                          <p className="text-sm text-warm-600">
+                            {school.detail}
+                          </p>
                         </div>
                       </div>
                     ))}
@@ -377,16 +591,26 @@ export default async function MarpolePage() {
                   Shopping &amp; Dining
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Granville Street between 67th and 71st Avenues is Marpole&apos;s commercial heart, mixing longtime locals with new arrivals.
+                  Granville Street between 67th and 71st Avenues is
+                  Marpole&apos;s commercial heart, mixing longtime locals with
+                  new arrivals.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  The restaurant scene stands out: Vietnamese pho, Korean barbecue, Italian trattorias, Japanese ramen, and cozy brunch spots. Quality rivals pricier dining districts at friendlier prices.
+                  The restaurant scene stands out: Vietnamese pho, Korean
+                  barbecue, Italian trattorias, Japanese ramen, and cozy brunch
+                  spots. Quality rivals pricier dining districts at friendlier
+                  prices.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Marine Drive has grocery stores, banks, and everyday services. Large Asian supermarkets offer outstanding produce. Richmond Centre and Aberdeen Centre malls are a five-minute drive across the bridge.
+                  Marine Drive has grocery stores, banks, and everyday services.
+                  Large Asian supermarkets offer outstanding produce. Richmond
+                  Centre and Aberdeen Centre malls are a five-minute drive
+                  across the bridge.
                 </p>
                 <p className="text-warm-600 leading-relaxed">
-                  New mixed-use developments along Cambie and Granville will add ground-floor retail and dining as the Community Plan brings more density.
+                  New mixed-use developments along Cambie and Granville will add
+                  ground-floor retail and dining as the Community Plan brings
+                  more density.
                 </p>
               </section>
 
@@ -406,23 +630,41 @@ export default async function MarpolePage() {
       <HomeownerGuides neighbourhood="marpole" className="mb-16" />
 
       {/* Related Neighbourhoods */}
-      <section id="related" className="py-16 bg-warm-50 border-t border-warm-100">
+      <section
+        id="related"
+        className="py-16 bg-warm-50 border-t border-warm-100"
+      >
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="font-serif text-3xl text-teal-950 mb-8 text-center">
             Related Articles
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto mb-12">
             {[
-              { title: "Best Neighbourhoods in Vancouver for Families (2026)", slug: "best-neighborhoods-vancouver-families-2026", category: "Neighbourhoods" },
-              { title: "Cambie Corridor Rezoning 2025: What Homeowners Need to Know", slug: "cambie-corridor-rezoning-2025-what-homeowners-need-to-know", category: "Market Analysis" },
-              { title: "First-Time Buyer Programs in BC (2026)", slug: "first-time-buyer-programs-bc-2026", category: "Buyer Resources" },
+              {
+                title: "Best Neighbourhoods in Vancouver for Families (2026)",
+                slug: "best-neighborhoods-vancouver-families-2026",
+                category: "Neighbourhoods",
+              },
+              {
+                title:
+                  "Cambie Corridor Rezoning 2025: What Homeowners Need to Know",
+                slug: "cambie-corridor-rezoning-2025-what-homeowners-need-to-know",
+                category: "Market Analysis",
+              },
+              {
+                title: "First-Time Buyer Programs in BC (2026)",
+                slug: "first-time-buyer-programs-bc-2026",
+                category: "Buyer Resources",
+              },
             ].map((post) => (
               <Link
                 key={post.slug}
                 href={`/resources/blog/${post.slug}`}
                 className="block bg-white rounded-xl p-5 border border-warm-100 hover:border-teal-200 hover:shadow-sm transition-all group"
               >
-                <span className="text-xs uppercase tracking-widest text-teal-600 font-semibold">{post.category}</span>
+                <span className="text-xs uppercase tracking-widest text-teal-600 font-semibold">
+                  {post.category}
+                </span>
                 <h3 className="font-serif text-sm text-teal-900 mt-1 group-hover:text-teal-700 transition-colors leading-snug">
                   {post.title}
                 </h3>

@@ -30,6 +30,54 @@ type MonthEntry = {
 
 const monthlyData: MonthEntry[] = [
   {
+    month: "October",
+    year: "2026",
+    neighbourhoods: [
+      {
+        name: "Oakridge",
+        detached: "$3.25M",
+        townhome: "$1.43M",
+        condo: "$977K",
+        href: "/neighborhoods/oakridge",
+      },
+      {
+        name: "Marpole",
+        detached: "$1.93M",
+        townhome: "$1.35M",
+        condo: "$669K",
+        href: "/neighborhoods/marpole",
+      },
+      {
+        name: "South Cambie",
+        detached: "$4.01M",
+        townhome: "$1.33M",
+        condo: "$1.03M",
+        href: "/neighborhoods/south-cambie",
+      },
+      {
+        name: "Riley Park",
+        detached: "$1.97M",
+        townhome: "$1.08M",
+        condo: "$982K",
+        href: "/neighborhoods/riley-park",
+      },
+      {
+        name: "Kerrisdale",
+        detached: "$2.88M",
+        townhome: "$1.45M",
+        condo: "$955K",
+        href: "/neighborhoods/kerrisdale",
+      },
+      {
+        name: "Cambie Corridor",
+        detached: "$2.47M",
+        townhome: "$1.51M",
+        condo: "$1.00M",
+        href: "/neighborhoods/cambie-corridor",
+      },
+    ],
+  },
+  {
     month: "July",
     year: "2026",
     neighbourhoods: [

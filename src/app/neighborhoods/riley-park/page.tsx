@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "What is the average home price in Riley Park, Vancouver?",
     answer:
-      "As of July 2026, the GVR MLS\u00ae HPI Main sub-area (which covers Riley Park) composite benchmark is $1.58M. The Vancouver East detached benchmark is $1.64M, condos start around $629K, and townhomes around $1.01M. Heritage character homes near Main Street can exceed $2.5M. For a personalized Riley Park market analysis, contact Aparna Kapur at 604-612-7694.",
+      "As of October 2026, the GVR MLS\u00ae HPI Main sub-area (which covers Riley Park) composite benchmark is $1.58M. The Main sub-area detached benchmark is $1.97M, apartments around $982K, and townhomes around $1.08M. Heritage character homes near Main Street can exceed $2.5M. For a personalized Riley Park market analysis, contact Aparna Kapur at 604-612-7694.",
   },
   {
     question: "Is Riley Park a good neighbourhood to buy in?",
@@ -83,7 +83,12 @@ export default async function RileyParkPage() {
         </div>
         <div className="relative max-w-7xl mx-auto px-6">
           <div className="flex items-center gap-2 text-sm text-teal-300/70 mb-4">
-            <Link href="/neighborhoods" className="hover:text-teal-200 transition-colors">Neighborhoods</Link>
+            <Link
+              href="/neighborhoods"
+              className="hover:text-teal-200 transition-colors"
+            >
+              Neighborhoods
+            </Link>
             <span>/</span>
             <span className="text-teal-200">Riley Park</span>
           </div>
@@ -103,7 +108,9 @@ export default async function RileyParkPage() {
             <div className="lg:col-span-3">
               <div className="grid grid-cols-3 gap-6 max-w-2xl">
                 <div>
-                  <p className="font-serif text-2xl text-teal-700">{NEIGHBOURHOODS["riley-park"].avgPrice}</p>
+                  <p className="font-serif text-2xl text-teal-700">
+                    {NEIGHBOURHOODS["riley-park"].avgPrice}
+                  </p>
                   <p className="text-xs text-warm-500 mt-1">Benchmark Price</p>
                 </div>
                 <div>
@@ -182,13 +189,19 @@ export default async function RileyParkPage() {
               {/* Overview */}
               <section className="mb-16">
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Riley Park sits in central Vancouver between King Edward, 41st Avenue, Main Street, and Cambie Street. A trend-setting neighborhood where creative energy and community spirit meet.
+                  Riley Park sits in central Vancouver between King Edward, 41st
+                  Avenue, Main Street, and Cambie Street. A trend-setting
+                  neighborhood where creative energy and community spirit meet.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Home to Vancouver&apos;s craft brewery district, this is a neighborhood built on independents: boutiques, acclaimed restaurants, and local cafes. No chain stores.
+                  Home to Vancouver&apos;s craft brewery district, this is a
+                  neighborhood built on independents: boutiques, acclaimed
+                  restaurants, and local cafes. No chain stores.
                 </p>
                 <p className="text-warm-600 leading-relaxed">
-                  Nat Bailey Stadium, a heritage ballpark hosting Vancouver Canadians summer baseball, anchors the community. Local character, walkability, and connection define life here.
+                  Nat Bailey Stadium, a heritage ballpark hosting Vancouver
+                  Canadians summer baseball, anchors the community. Local
+                  character, walkability, and connection define life here.
                 </p>
               </section>
 
@@ -210,16 +223,27 @@ export default async function RileyParkPage() {
                   Living in Riley Park
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Step off Main Street and you are on quiet, tree-lined blocks with character homes and the occasional newer infill. Mature canopies, tended gardens, and neighbors who know each other.
+                  Step off Main Street and you are on quiet, tree-lined blocks
+                  with character homes and the occasional newer infill. Mature
+                  canopies, tended gardens, and neighbors who know each other.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Popular with young professionals and growing families. Residents support local businesses and show up for community events.
+                  Popular with young professionals and growing families.
+                  Residents support local businesses and show up for community
+                  events.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Flat white from a specialty roaster on Main. Walk the kids to Emily Carr Elementary. Cycle to work via the Ontario Street Greenway. After school: swimming at Hillcrest. Evening: pints at Brassneck, farm-to-table dinner, or Vancouver Canadians baseball at Nat Bailey with mountains glowing behind the outfield.
+                  Flat white from a specialty roaster on Main. Walk the kids to
+                  Emily Carr Elementary. Cycle to work via the Ontario Street
+                  Greenway. After school: swimming at Hillcrest. Evening: pints
+                  at Brassneck, farm-to-table dinner, or Vancouver Canadians
+                  baseball at Nat Bailey with mountains glowing behind the
+                  outfield.
                 </p>
                 <p className="text-warm-600 leading-relaxed">
-                  Weekends: farmers&apos; market, vintage shops on Main, Queen Elizabeth Park. Creative, connected, and grounded in community.
+                  Weekends: farmers&apos; market, vintage shops on Main, Queen
+                  Elizabeth Park. Creative, connected, and grounded in
+                  community.
                 </p>
               </section>
 
@@ -229,30 +253,60 @@ export default async function RileyParkPage() {
                   Riley Park Real Estate Market
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Strong demand and a housing stock that rewards buyers who appreciate character and charm.
+                  Strong demand and a housing stock that rewards buyers who
+                  appreciate character and charm.
                 </p>
                 <div className="space-y-4 mb-6">
                   {[
-                    { type: "Character Homes", range: "$1.4M - $2.5M+", desc: "Original Craftsman bungalows, Vancouver Specials, and heritage homes on established lots. Van East detached benchmark: $1.64M." },
-                    { type: "Duplexes & Townhomes", range: "$850K - $1.4M", desc: "Side-by-side and stacked duplexes, plus newer townhome developments. Van East townhome benchmark: $1.00M." },
-                    { type: "Condos & Apartments", range: "$450K - $800K", desc: "Low-rise and mid-rise buildings, many along or near Main Street. Van East condo benchmark: $625K." },
+                    {
+                      type: "Character Homes",
+                      range: "$1.4M - $2.5M+",
+                      desc: "Original Craftsman bungalows, Vancouver Specials, and heritage homes on established lots. Main sub-area detached benchmark: $1.97M.",
+                    },
+                    {
+                      type: "Duplexes & Townhomes",
+                      range: "$850K - $1.4M",
+                      desc: "Side-by-side and stacked duplexes, plus newer townhome developments. Main sub-area townhome benchmark: $1.08M.",
+                    },
+                    {
+                      type: "Condos & Apartments",
+                      range: "$450K - $800K",
+                      desc: "Low-rise and mid-rise buildings, many along or near Main Street. Main sub-area apartment benchmark: $982K.",
+                    },
                   ].map((item) => (
-                    <div key={item.type} className="bg-warm-50 rounded-xl p-5 border-l-4 border-teal-500">
+                    <div
+                      key={item.type}
+                      className="bg-warm-50 rounded-xl p-5 border-l-4 border-teal-500"
+                    >
                       <div className="flex items-baseline gap-3 mb-1">
-                        <span className="font-serif text-teal-700">{item.range}</span>
-                        <h4 className="font-medium text-teal-950">{item.type}</h4>
+                        <span className="font-serif text-teal-700">
+                          {item.range}
+                        </span>
+                        <h4 className="font-medium text-teal-950">
+                          {item.type}
+                        </h4>
                       </div>
                       <p className="text-sm text-warm-600">{item.desc}</p>
                     </div>
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Main sub-area composite benchmark: $1.62M (July 2026, -3.6% YoY). Vancouver East detached benchmark: $1.64M. Character homes in prime locations can exceed $2.5M. Demand outpaces supply, especially for well-maintained heritage homes. Main Street proximity commands a premium.
+                  Main sub-area composite benchmark: $1.58M (October 2026, -2.5%
+                  YoY). Main sub-area detached benchmark: $1.97M. Character
+                  homes in prime locations can exceed $2.5M. Demand outpaces
+                  supply, especially for well-maintained heritage homes. Main
+                  Street proximity commands a premium.
                 </p>
                 <div className="bg-teal-50 rounded-2xl p-6 border border-teal-100">
-                  <p className="text-sm font-semibold text-teal-900 mb-2">Investment Outlook</p>
+                  <p className="text-sm font-semibold text-teal-900 mb-2">
+                    Investment Outlook
+                  </p>
                   <p className="text-sm text-teal-800/80">
-                    Long-term value drivers: Cambie Corridor densification, the Broadway Subway extension, limited detached supply, and growing demand for walkable, character-rich neighborhoods. Properties with laneway suite or duplex zoning potential offer strong returns.
+                    Long-term value drivers: Cambie Corridor densification, the
+                    Broadway Subway extension, limited detached supply, and
+                    growing demand for walkable, character-rich neighborhoods.
+                    Properties with laneway suite or duplex zoning potential
+                    offer strong returns.
                   </p>
                 </div>
               </section>
@@ -263,23 +317,52 @@ export default async function RileyParkPage() {
                   Getting Around
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-6">
-                  Riley Park offers strong transit connectivity and is highly walkable.
+                  Riley Park offers strong transit connectivity and is highly
+                  walkable.
                 </p>
                 <div className="space-y-4 mb-6">
                   {[
-                    { mode: "SkyTrain", detail: "King Edward (Canada Line) to the west; Broadway-City Hall (Expo/Millennium) to the north. Downtown in 15 min." },
-                    { mode: "Bus", detail: "The 3 runs the length of Main Street. King Edward (25), Broadway (9/99 B-Line), and 41st (43) provide east-west connections." },
-                    { mode: "Cycling", detail: "Ontario Street Greenway provides a dedicated north-south route. Flat terrain makes cycling a popular commute option." },
-                    { mode: "Walking", detail: "Walk score in the 90s. Most errands, dining, and shopping within walking distance of Main Street." },
+                    {
+                      mode: "SkyTrain",
+                      detail:
+                        "King Edward (Canada Line) to the west; Broadway-City Hall (Expo/Millennium) to the north. Downtown in 15 min.",
+                    },
+                    {
+                      mode: "Bus",
+                      detail:
+                        "The 3 runs the length of Main Street. King Edward (25), Broadway (9/99 B-Line), and 41st (43) provide east-west connections.",
+                    },
+                    {
+                      mode: "Cycling",
+                      detail:
+                        "Ontario Street Greenway provides a dedicated north-south route. Flat terrain makes cycling a popular commute option.",
+                    },
+                    {
+                      mode: "Walking",
+                      detail:
+                        "Walk score in the 90s. Most errands, dining, and shopping within walking distance of Main Street.",
+                    },
                   ].map((item) => (
                     <div key={item.mode} className="flex gap-4">
                       <div className="w-10 h-10 rounded-lg bg-teal-50 flex items-center justify-center shrink-0 mt-0.5">
-                        <svg className="w-5 h-5 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <svg
+                          className="w-5 h-5 text-teal-600"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                          />
                         </svg>
                       </div>
                       <div>
-                        <p className="text-sm font-semibold text-teal-950">{item.mode}</p>
+                        <p className="text-sm font-semibold text-teal-950">
+                          {item.mode}
+                        </p>
                         <p className="text-sm text-warm-600">{item.detail}</p>
                       </div>
                     </div>
@@ -293,17 +376,32 @@ export default async function RileyParkPage() {
                   Parks
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Riley Park residents have access to excellent parks, recreation facilities, and green spaces:
+                  Riley Park residents have access to excellent parks,
+                  recreation facilities, and green spaces:
                 </p>
                 <div className="bg-warm-50 rounded-xl p-5 mb-6 space-y-5">
                   {[
-                    { name: "Riley Park", desc: "Sports fields, playground, and Nat Bailey Stadium (Vancouver Canadians baseball). Summer evening games with the North Shore mountains as backdrop are a quintessential Vancouver experience." },
-                    { name: "Hillcrest Community Centre & Park", desc: "Built for the 2010 Olympics. 50-metre pool, ice rink, gymnasium, fitness centre, library branch, playgrounds, and playing fields." },
-                    { name: "Queen Elizabeth Park", desc: "Just west of Riley Park. Bloedel Conservatory, rose gardens, arboretum, pitch-and-putt, and panoramic city and mountain views." },
-                    { name: "Douglas Park", desc: "Northern edge of the neighborhood. Community centre, outdoor pool, tennis courts, playgrounds, and off-leash dog area." },
+                    {
+                      name: "Riley Park",
+                      desc: "Sports fields, playground, and Nat Bailey Stadium (Vancouver Canadians baseball). Summer evening games with the North Shore mountains as backdrop are a quintessential Vancouver experience.",
+                    },
+                    {
+                      name: "Hillcrest Community Centre & Park",
+                      desc: "Built for the 2010 Olympics. 50-metre pool, ice rink, gymnasium, fitness centre, library branch, playgrounds, and playing fields.",
+                    },
+                    {
+                      name: "Queen Elizabeth Park",
+                      desc: "Just west of Riley Park. Bloedel Conservatory, rose gardens, arboretum, pitch-and-putt, and panoramic city and mountain views.",
+                    },
+                    {
+                      name: "Douglas Park",
+                      desc: "Northern edge of the neighborhood. Community centre, outdoor pool, tennis courts, playgrounds, and off-leash dog area.",
+                    },
                   ].map((park) => (
                     <div key={park.name}>
-                      <h4 className="font-medium text-teal-950 mb-1">{park.name}</h4>
+                      <h4 className="font-medium text-teal-950 mb-1">
+                        {park.name}
+                      </h4>
                       <p className="text-sm text-warm-600">{park.desc}</p>
                     </div>
                   ))}
@@ -316,24 +414,75 @@ export default async function RileyParkPage() {
                   Education
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-6">
-                  Riley Park serves families well with strong public schools at every level:
+                  Riley Park serves families well with strong public schools at
+                  every level:
                 </p>
                 <div className="bg-warm-50 rounded-xl p-5 mb-6 space-y-4">
                   {[
-                    { name: "General Wolfe Elementary", type: "K-7 Public", detail: "Serves the heart of Riley Park. Strong community engagement." },
-                    { name: "Emily Carr Elementary", type: "K-7 Public", detail: "Excellent catchment school with a welcoming community." },
-                    { name: "Sir William Van Horne Elementary", type: "K-7 Public", detail: "Near the western edge, serving the Cambie-Riley Park border." },
-                    { name: "Sir Charles Tupper Secondary", type: "8-12 Public", detail: "French Immersion, strong arts, and diverse extracurriculars." },
-                    { name: "Eric Hamber Secondary", type: "8-12 Public", detail: "Alternative catchment just west. Strong academics and athletics." },
-                    { name: "Langara College", type: "Post-Secondary", detail: "At 49th and Cambie. University transfer, diplomas, and continuing education for 23,000+ students." },
+                    {
+                      name: "General Wolfe Elementary",
+                      type: "K-7 Public",
+                      detail:
+                        "Serves the heart of Riley Park. Strong community engagement.",
+                    },
+                    {
+                      name: "Emily Carr Elementary",
+                      type: "K-7 Public",
+                      detail:
+                        "Excellent catchment school with a welcoming community.",
+                    },
+                    {
+                      name: "Sir William Van Horne Elementary",
+                      type: "K-7 Public",
+                      detail:
+                        "Near the western edge, serving the Cambie-Riley Park border.",
+                    },
+                    {
+                      name: "Sir Charles Tupper Secondary",
+                      type: "8-12 Public",
+                      detail:
+                        "French Immersion, strong arts, and diverse extracurriculars.",
+                    },
+                    {
+                      name: "Eric Hamber Secondary",
+                      type: "8-12 Public",
+                      detail:
+                        "Alternative catchment just west. Strong academics and athletics.",
+                    },
+                    {
+                      name: "Langara College",
+                      type: "Post-Secondary",
+                      detail:
+                        "At 49th and Cambie. University transfer, diplomas, and continuing education for 23,000+ students.",
+                    },
                   ].map((school) => (
                     <div key={school.name} className="flex items-start gap-3">
-                      <svg className="w-5 h-5 text-teal-600 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14l9-5-9-5-9 5 9 5z" />
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                      <svg
+                        className="w-5 h-5 text-teal-600 mt-0.5 shrink-0"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={1.5}
+                          d="M12 14l9-5-9-5-9 5 9 5z"
+                        />
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={1.5}
+                          d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"
+                        />
                       </svg>
                       <div>
-                        <p className="text-sm font-medium text-teal-950">{school.name} <span className="font-normal text-warm-500">({school.type})</span></p>
+                        <p className="text-sm font-medium text-teal-950">
+                          {school.name}{" "}
+                          <span className="font-normal text-warm-500">
+                            ({school.type})
+                          </span>
+                        </p>
                         <p className="text-sm text-warm-600">{school.detail}</p>
                       </div>
                     </div>
@@ -347,19 +496,33 @@ export default async function RileyParkPage() {
                   Shopping &amp; Dining
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Independent ownership defines Riley Park, from bookshops and record stores to farm-to-table restaurants and coffee roasters. No big box retailers. That is the point.
+                  Independent ownership defines Riley Park, from bookshops and
+                  record stores to farm-to-table restaurants and coffee
+                  roasters. No big box retailers. That is the point.
                 </p>
                 <div className="bg-gold-50 rounded-2xl p-6 mb-6 border border-gold-200">
-                  <p className="text-sm font-semibold text-gold-800 mb-2">The Craft Brewery District</p>
+                  <p className="text-sm font-semibold text-gold-800 mb-2">
+                    The Craft Brewery District
+                  </p>
                   <p className="text-sm text-gold-700">
-                    Main Street is the epicentre of Vancouver&apos;s craft beer scene. 33 Acres, Brassneck, Main Street Brewing, Faculty Brewing, and others form a walkable brewery district. Tasting rooms double as gathering spots, hosting events, art shows, and food pop-ups.
+                    Main Street is the epicentre of Vancouver&apos;s craft beer
+                    scene. 33 Acres, Brassneck, Main Street Brewing, Faculty
+                    Brewing, and others form a walkable brewery district.
+                    Tasting rooms double as gathering spots, hosting events, art
+                    shows, and food pop-ups.
                   </p>
                 </div>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  The dining scene spans cuisines and price points: acclaimed restaurants, wine bars, family pizzerias, and international kitchens. The vintage and thrift scene is among Vancouver&apos;s best, with mid-century furniture, rare vinyl, and vintage clothing.
+                  The dining scene spans cuisines and price points: acclaimed
+                  restaurants, wine bars, family pizzerias, and international
+                  kitchens. The vintage and thrift scene is among
+                  Vancouver&apos;s best, with mid-century furniture, rare vinyl,
+                  and vintage clothing.
                 </p>
                 <p className="text-warm-600 leading-relaxed">
-                  For everyday needs, the neighborhood has independent grocers, pharmacies, and services along Main Street and King Edward Avenue. Larger shopping options at Oakridge just minutes away.
+                  For everyday needs, the neighborhood has independent grocers,
+                  pharmacies, and services along Main Street and King Edward
+                  Avenue. Larger shopping options at Oakridge just minutes away.
                 </p>
               </section>
 
@@ -394,7 +557,9 @@ export default async function RileyParkPage() {
                       <p className="font-serif text-teal-950 group-hover:text-teal-700 transition-colors">
                         {name}
                       </p>
-                      <p className="text-xs text-warm-500 mt-1">View neighbourhood guide</p>
+                      <p className="text-xs text-warm-500 mt-1">
+                        View neighbourhood guide
+                      </p>
                     </Link>
                   ))}
                 </div>
@@ -403,14 +568,23 @@ export default async function RileyParkPage() {
                     href="/buying/search"
                     className="inline-flex items-center gap-2 text-sm font-medium text-teal-700 hover:text-teal-900 transition-colors"
                   >
-                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                    <svg
+                      className="w-4 h-4"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth={1.5}
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"
+                      />
                     </svg>
                     Search all homes for sale in Vancouver
                   </Link>
                 </div>
               </section>
-
             </div>
           </div>
         </div>

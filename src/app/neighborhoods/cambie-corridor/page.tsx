@@ -16,7 +16,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Cambie Corridor Homes for Sale | Vancouver Area Guide",
   description:
-    "Cambie Corridor homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.51M, -6.6% year over year, plus schools, transit, and local detail.",
+    "Cambie Corridor homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.47M, -4.6% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Cambie Corridor Vancouver real estate",
     "Cambie Corridor condos for sale",
@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "What is the average home price in Cambie Corridor, Vancouver?",
     answer:
-      "The composite benchmark price in Cambie Corridor is $1.50M (July 2026). Condos average around $1.02M, townhomes $1.60M, and detached homes $2.62M. Prices vary by proximity to SkyTrain stations and development nodes. Contact Aparna Kapur at 604-612-7694 for a current market evaluation tailored to your budget and goals.",
+      "The composite benchmark price in Cambie Corridor is $1.47M (October 2026). Condos average around $1.00M, townhomes $1.51M, and detached homes $2.47M. Prices vary by proximity to SkyTrain stations and development nodes. Contact Aparna Kapur at 604-612-7694 for a current market evaluation tailored to your budget and goals.",
   },
   {
     question: "What is the Cambie Corridor rezoning?",
@@ -76,14 +76,20 @@ export default async function CambieCorridorPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: "url('/images/neighborhoods/cambie-corridor.webp')",
+            backgroundImage:
+              "url('/images/neighborhoods/cambie-corridor.webp')",
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-r from-teal-950/90 via-teal-950/75 to-teal-950/50" />
         </div>
         <div className="relative max-w-7xl mx-auto px-6">
           <div className="flex items-center gap-2 text-sm text-teal-300/70 mb-4">
-            <Link href="/neighborhoods" className="hover:text-teal-200 transition-colors">Neighborhoods</Link>
+            <Link
+              href="/neighborhoods"
+              className="hover:text-teal-200 transition-colors"
+            >
+              Neighborhoods
+            </Link>
             <span>/</span>
             <span className="text-teal-200">Cambie Corridor</span>
           </div>
@@ -100,7 +106,9 @@ export default async function CambieCorridorPage() {
         <div className="max-w-7xl mx-auto px-6 py-8">
           <div className="grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
             <div>
-              <p className="font-serif text-2xl text-teal-700">{NEIGHBOURHOODS["cambie-corridor"].avgPrice}</p>
+              <p className="font-serif text-2xl text-teal-700">
+                {NEIGHBOURHOODS["cambie-corridor"].avgPrice}
+              </p>
               <p className="text-xs text-warm-500 mt-1">Benchmark Price</p>
             </div>
             <div>
@@ -184,13 +192,26 @@ export default async function CambieCorridorPage() {
                   Overview
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  The Cambie Corridor stretches 6 km along Cambie Street from downtown&apos;s edge south to the Fraser River at Marine Drive. Defined by the Canada Line beneath it, this corridor is the blueprint for Vancouver&apos;s evolution into a denser, more connected city.
+                  The Cambie Corridor stretches 6 km along Cambie Street from
+                  downtown&apos;s edge south to the Fraser River at Marine
+                  Drive. Defined by the Canada Line beneath it, this corridor is
+                  the blueprint for Vancouver&apos;s evolution into a denser,
+                  more connected city.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Five station areas (Broadway-City Hall, King Edward, Oakridge-41st, Langara-49th, Marine Drive) each have distinct character and real estate profiles. The northern end near Broadway is urban and dense with restaurants, shops, and offices. Moving south, streets grow quieter before reaching the mixed-use Marine Gateway hub.
+                  Five station areas (Broadway-City Hall, King Edward,
+                  Oakridge-41st, Langara-49th, Marine Drive) each have distinct
+                  character and real estate profiles. The northern end near
+                  Broadway is urban and dense with restaurants, shops, and
+                  offices. Moving south, streets grow quieter before reaching
+                  the mixed-use Marine Gateway hub.
                 </p>
                 <p className="text-warm-600 leading-relaxed">
-                  Since the Canada Line opened in 2009, billions in development have reshaped block after block with condos, townhomes, rentals, retail, and community spaces. For buyers and investors, the corridor is one of Metro Vancouver&apos;s most compelling long-term plays.
+                  Since the Canada Line opened in 2009, billions in development
+                  have reshaped block after block with condos, townhomes,
+                  rentals, retail, and community spaces. For buyers and
+                  investors, the corridor is one of Metro Vancouver&apos;s most
+                  compelling long-term plays.
                 </p>
               </section>
 
@@ -215,31 +236,64 @@ export default async function CambieCorridorPage() {
                   The Cambie Corridor Plan
                 </h2>
                 <div className="bg-gold-50 rounded-2xl p-6 mb-6 border border-gold-200">
-                  <p className="text-sm font-semibold text-gold-800 mb-2">City of Vancouver Master Plan</p>
+                  <p className="text-sm font-semibold text-gold-800 mb-2">
+                    City of Vancouver Master Plan
+                  </p>
                   <p className="text-sm text-gold-700">
-                    One of Vancouver&apos;s most ambitious planning initiatives. Adopted 2011-2018, it establishes a framework for densification along the Canada Line, building complete communities around every station.
+                    One of Vancouver&apos;s most ambitious planning initiatives.
+                    Adopted 2011-2018, it establishes a framework for
+                    densification along the Canada Line, building complete
+                    communities around every station.
                   </p>
                 </div>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Graduated density: tallest towers and densest mixed-use near each station, transitioning to mid-rise, townhomes, and duplexes further out, preserving existing character beyond the corridor.
+                  Graduated density: tallest towers and densest mixed-use near
+                  each station, transitioning to mid-rise, townhomes, and
+                  duplexes further out, preserving existing character beyond the
+                  corridor.
                 </p>
-                <h3 className="font-serif text-xl text-teal-900 mt-8 mb-3">Key Station Areas</h3>
+                <h3 className="font-serif text-xl text-teal-900 mt-8 mb-3">
+                  Key Station Areas
+                </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
                   {[
-                    { station: "Broadway-City Hall", desc: "The corridor's northern anchor. A major transit interchange connecting to the new Broadway Subway. High-density mixed-use with offices, retail, and condos." },
-                    { station: "King Edward", desc: "Quieter mid-corridor node with mid-rise condos and townhomes. Walkable to Douglas Park and established residential streets." },
-                    { station: "Oakridge-41st", desc: "Home to the massive Oakridge Park redevelopment. Emerging as a major urban centre with towers, retail, and a 9-acre public park." },
-                    { station: "Langara-49th", desc: "Close to Langara College and Langara Golf Course. A mix of new condos, townhomes, and established single-family homes." },
-                    { station: "Marine Drive", desc: "The southern anchor, anchored by Marine Gateway's mixed-use towers with retail, cinemas, and direct SkyTrain access." },
+                    {
+                      station: "Broadway-City Hall",
+                      desc: "The corridor's northern anchor. A major transit interchange connecting to the new Broadway Subway. High-density mixed-use with offices, retail, and condos.",
+                    },
+                    {
+                      station: "King Edward",
+                      desc: "Quieter mid-corridor node with mid-rise condos and townhomes. Walkable to Douglas Park and established residential streets.",
+                    },
+                    {
+                      station: "Oakridge-41st",
+                      desc: "Home to the massive Oakridge Park redevelopment. Emerging as a major urban centre with towers, retail, and a 9-acre public park.",
+                    },
+                    {
+                      station: "Langara-49th",
+                      desc: "Close to Langara College and Langara Golf Course. A mix of new condos, townhomes, and established single-family homes.",
+                    },
+                    {
+                      station: "Marine Drive",
+                      desc: "The southern anchor, anchored by Marine Gateway's mixed-use towers with retail, cinemas, and direct SkyTrain access.",
+                    },
                   ].map((item) => (
-                    <div key={item.station} className="bg-warm-50 rounded-xl p-5">
-                      <p className="font-serif text-lg text-teal-700">{item.station}</p>
+                    <div
+                      key={item.station}
+                      className="bg-warm-50 rounded-xl p-5"
+                    >
+                      <p className="font-serif text-lg text-teal-700">
+                        {item.station}
+                      </p>
                       <p className="text-xs text-warm-600 mt-2">{item.desc}</p>
                     </div>
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed">
-                  New projects break ground every year. Buyers get ongoing new construction and pre-sale opportunities. Owners benefit from improving amenities and appreciating values as phases complete.
+                  New projects break ground every year. Buyers get ongoing new
+                  construction and pre-sale opportunities. Owners benefit from
+                  improving amenities and appreciating values as phases
+                  complete.
                 </p>
               </section>
 
@@ -249,30 +303,59 @@ export default async function CambieCorridorPage() {
                   Cambie Corridor Real Estate Market
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Condos and townhomes dominate, reflecting transit-oriented density. Detached homes still exist but are increasingly giving way to multi-family development.
+                  Condos and townhomes dominate, reflecting transit-oriented
+                  density. Detached homes still exist but are increasingly
+                  giving way to multi-family development.
                 </p>
                 <div className="space-y-4 mb-6">
                   {[
-                    { type: "Condominiums", range: "$650K - $1.3M", desc: "Most common type. Benchmark: $1.01M. Modern amenities, open layouts, strong rental potential." },
-                    { type: "Townhomes", range: "$1.3M - $2.0M", desc: "Popular family option. Benchmark: $1.75M. Many offer 3-bedroom layouts with private outdoor space." },
-                    { type: "Detached Homes", range: "$2.0M - $3.5M+", desc: "Few remain on side streets. Benchmark: $2.43M. Many carry development potential under Corridor Plan rezoning." },
+                    {
+                      type: "Condominiums",
+                      range: "$650K - $1.3M",
+                      desc: "Most common type. Benchmark: $1.00M. Modern amenities, open layouts, strong rental potential.",
+                    },
+                    {
+                      type: "Townhomes",
+                      range: "$1.3M - $2.0M",
+                      desc: "Popular family option. Benchmark: $1.51M. Many offer 3-bedroom layouts with private outdoor space.",
+                    },
+                    {
+                      type: "Detached Homes",
+                      range: "$2.0M - $3.5M+",
+                      desc: "Few remain on side streets. Benchmark: $2.47M. Many carry development potential under Corridor Plan rezoning.",
+                    },
                   ].map((item) => (
-                    <div key={item.type} className="bg-warm-50 rounded-xl p-5 border-l-4 border-teal-500">
+                    <div
+                      key={item.type}
+                      className="bg-warm-50 rounded-xl p-5 border-l-4 border-teal-500"
+                    >
                       <div className="flex items-baseline justify-between mb-1">
-                        <h4 className="font-medium text-teal-950">{item.type}</h4>
-                        <span className="font-serif text-teal-700">{item.range}</span>
+                        <h4 className="font-medium text-teal-950">
+                          {item.type}
+                        </h4>
+                        <span className="font-serif text-teal-700">
+                          {item.range}
+                        </span>
                       </div>
                       <p className="text-sm text-warm-600">{item.desc}</p>
                     </div>
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Composite benchmark: $1.50M (July 2026, -6.6% YoY). The northern end near Broadway commands premium prices. The southern end near Marine Drive and Langara offers more affordable entry.
+                  Composite benchmark: $1.47M (October 2026, -4.6% YoY). The
+                  northern end near Broadway commands premium prices. The
+                  southern end near Marine Drive and Langara offers more
+                  affordable entry.
                 </p>
                 <div className="bg-teal-50 rounded-2xl p-6 border border-teal-100">
-                  <p className="text-sm font-semibold text-teal-900 mb-2">Investment Outlook</p>
+                  <p className="text-sm font-semibold text-teal-900 mb-2">
+                    Investment Outlook
+                  </p>
                   <p className="text-sm text-teal-800/80">
-                    City-sanctioned densification and ongoing construction support long-term appreciation. Canada Line transit drives a cycle of increasing demand, improving amenities, and rising values. Pre-sales offer entry points along the corridor.
+                    City-sanctioned densification and ongoing construction
+                    support long-term appreciation. Canada Line transit drives a
+                    cycle of increasing demand, improving amenities, and rising
+                    values. Pre-sales offer entry points along the corridor.
                   </p>
                 </div>
               </section>
@@ -287,20 +370,52 @@ export default async function CambieCorridorPage() {
                 </p>
                 <div className="space-y-4 mb-6">
                   {[
-                    { mode: "SkyTrain (Canada Line)", detail: "Five stations. Downtown in 15 min, YVR in 20. Trains every 3-6 minutes at peak." },
-                    { mode: "Broadway Subway", detail: "Connects at Broadway-City Hall, improving east-west transit to UBC, Commercial Drive, and beyond." },
-                    { mode: "Bus", detail: "Cambie (15), 41st (43), and 49th (49) connect to UBC, Metrotown, and surrounding areas." },
-                    { mode: "Cycling", detail: "Ontario and Heather Street greenways run parallel. Arbutus Greenway accessible nearby." },
-                    { mode: "Driving", detail: "Cambie runs north-south. Oak, Granville, and Main parallel. Highway 99 via Oak Street Bridge at the southern end." },
+                    {
+                      mode: "SkyTrain (Canada Line)",
+                      detail:
+                        "Five stations. Downtown in 15 min, YVR in 20. Trains every 3-6 minutes at peak.",
+                    },
+                    {
+                      mode: "Broadway Subway",
+                      detail:
+                        "Connects at Broadway-City Hall, improving east-west transit to UBC, Commercial Drive, and beyond.",
+                    },
+                    {
+                      mode: "Bus",
+                      detail:
+                        "Cambie (15), 41st (43), and 49th (49) connect to UBC, Metrotown, and surrounding areas.",
+                    },
+                    {
+                      mode: "Cycling",
+                      detail:
+                        "Ontario and Heather Street greenways run parallel. Arbutus Greenway accessible nearby.",
+                    },
+                    {
+                      mode: "Driving",
+                      detail:
+                        "Cambie runs north-south. Oak, Granville, and Main parallel. Highway 99 via Oak Street Bridge at the southern end.",
+                    },
                   ].map((item) => (
                     <div key={item.mode} className="flex gap-4">
                       <div className="w-10 h-10 rounded-lg bg-teal-50 flex items-center justify-center shrink-0 mt-0.5">
-                        <svg className="w-5 h-5 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <svg
+                          className="w-5 h-5 text-teal-600"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                          />
                         </svg>
                       </div>
                       <div>
-                        <p className="text-sm font-semibold text-teal-950">{item.mode}</p>
+                        <p className="text-sm font-semibold text-teal-950">
+                          {item.mode}
+                        </p>
                         <p className="text-sm text-warm-600">{item.detail}</p>
                       </div>
                     </div>
@@ -314,18 +429,43 @@ export default async function CambieCorridorPage() {
                   Parks &amp; Recreation
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Quality parks and recreation within walking distance throughout the corridor:
+                  Quality parks and recreation within walking distance
+                  throughout the corridor:
                 </p>
                 <div className="bg-warm-50 rounded-xl p-5 space-y-4 mb-6">
                   {[
-                    { name: "Queen Elizabeth Park", desc: "Adjacent to the corridor near 33rd. City and mountain views, Bloedel Conservatory, rose gardens, pitch-and-putt, and walking trails." },
-                    { name: "Douglas Park", desc: "Near King Edward station. Playing fields, tennis, playground, outdoor pool, and community centre." },
-                    { name: "Hillcrest Community Centre & Park", desc: "Built for the 2010 Olympics. Pool, ice rink, gymnasium, and playing fields near Oakridge-41st." },
-                    { name: "Langara Golf Course", desc: "18-hole public course near Langara-49th with perimeter walking trails." },
-                    { name: "Pocket Parks & Greenways", desc: "Developers contribute new parks under the Corridor Plan. Pocket parks and streetscaping added with each phase." },
+                    {
+                      name: "Queen Elizabeth Park",
+                      desc: "Adjacent to the corridor near 33rd. City and mountain views, Bloedel Conservatory, rose gardens, pitch-and-putt, and walking trails.",
+                    },
+                    {
+                      name: "Douglas Park",
+                      desc: "Near King Edward station. Playing fields, tennis, playground, outdoor pool, and community centre.",
+                    },
+                    {
+                      name: "Hillcrest Community Centre & Park",
+                      desc: "Built for the 2010 Olympics. Pool, ice rink, gymnasium, and playing fields near Oakridge-41st.",
+                    },
+                    {
+                      name: "Langara Golf Course",
+                      desc: "18-hole public course near Langara-49th with perimeter walking trails.",
+                    },
+                    {
+                      name: "Pocket Parks & Greenways",
+                      desc: "Developers contribute new parks under the Corridor Plan. Pocket parks and streetscaping added with each phase.",
+                    },
                   ].map((park, i, arr) => (
-                    <div key={park.name} className={i < arr.length - 1 ? "pb-4 border-b border-warm-200" : ""}>
-                      <h4 className="font-medium text-teal-950 mb-1">{park.name}</h4>
+                    <div
+                      key={park.name}
+                      className={
+                        i < arr.length - 1
+                          ? "pb-4 border-b border-warm-200"
+                          : ""
+                      }
+                    >
+                      <h4 className="font-medium text-teal-950 mb-1">
+                        {park.name}
+                      </h4>
                       <p className="text-sm text-warm-600">{park.desc}</p>
                     </div>
                   ))}
@@ -338,47 +478,139 @@ export default async function CambieCorridorPage() {
                   Schools &amp; Education
                 </h2>
                 <p className="text-warm-600 leading-relaxed mb-6">
-                  Spanning multiple neighborhoods, families access different schools depending on their section:
+                  Spanning multiple neighborhoods, families access different
+                  schools depending on their section:
                 </p>
                 <div className="mb-6">
-                  <h3 className="font-serif text-lg text-teal-900 mb-3">Public Elementary Schools</h3>
+                  <h3 className="font-serif text-lg text-teal-900 mb-3">
+                    Public Elementary Schools
+                  </h3>
                   <div className="bg-warm-50 rounded-xl p-4 space-y-3">
                     {[
-                      { name: "Van Horne Elementary", type: "K-7 Public", detail: "Central corridor near Oakridge-41st. Strong academics, diverse student body." },
-                      { name: "Jamieson Elementary", type: "K-7 Public", detail: "Well-regarded option in the Oakridge catchment." },
-                      { name: "Douglas Park Community School", type: "K-7 Public", detail: "Northern corridor near King Edward. Community-focused." },
-                      { name: "Sir Richard McBride Elementary", type: "K-7 Public", detail: "Southern corridor near Marine Drive." },
+                      {
+                        name: "Van Horne Elementary",
+                        type: "K-7 Public",
+                        detail:
+                          "Central corridor near Oakridge-41st. Strong academics, diverse student body.",
+                      },
+                      {
+                        name: "Jamieson Elementary",
+                        type: "K-7 Public",
+                        detail:
+                          "Well-regarded option in the Oakridge catchment.",
+                      },
+                      {
+                        name: "Douglas Park Community School",
+                        type: "K-7 Public",
+                        detail:
+                          "Northern corridor near King Edward. Community-focused.",
+                      },
+                      {
+                        name: "Sir Richard McBride Elementary",
+                        type: "K-7 Public",
+                        detail: "Southern corridor near Marine Drive.",
+                      },
                     ].map((school, i, arr) => (
-                      <div key={school.name} className={`flex items-start gap-3 ${i < arr.length - 1 ? "pb-3 border-b border-warm-200" : ""}`}>
-                        <svg className="w-5 h-5 text-teal-600 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14l9-5-9-5-9 5 9 5z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                      <div
+                        key={school.name}
+                        className={`flex items-start gap-3 ${i < arr.length - 1 ? "pb-3 border-b border-warm-200" : ""}`}
+                      >
+                        <svg
+                          className="w-5 h-5 text-teal-600 mt-0.5 shrink-0"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M12 14l9-5-9-5-9 5 9 5z"
+                          />
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"
+                          />
                         </svg>
                         <div>
-                          <p className="text-sm font-medium text-teal-950">{school.name} <span className="font-normal text-warm-500">({school.type})</span></p>
-                          <p className="text-sm text-warm-600">{school.detail}</p>
+                          <p className="text-sm font-medium text-teal-950">
+                            {school.name}{" "}
+                            <span className="font-normal text-warm-500">
+                              ({school.type})
+                            </span>
+                          </p>
+                          <p className="text-sm text-warm-600">
+                            {school.detail}
+                          </p>
                         </div>
                       </div>
                     ))}
                   </div>
                 </div>
                 <div className="mb-6">
-                  <h3 className="font-serif text-lg text-teal-900 mb-3">Secondary &amp; Post-Secondary</h3>
+                  <h3 className="font-serif text-lg text-teal-900 mb-3">
+                    Secondary &amp; Post-Secondary
+                  </h3>
                   <div className="bg-warm-50 rounded-xl p-4 space-y-3">
                     {[
-                      { name: "Eric Hamber Secondary", type: "8-12 Public", detail: "Central corridor. Strong academics and athletics." },
-                      { name: "Sir Winston Churchill Secondary", type: "8-12 Public", detail: "Serves the Oakridge-41st section." },
-                      { name: "John Oliver Secondary", type: "8-12 Public", detail: "Southern corridor near Marine Drive." },
-                      { name: "Langara College", type: "Post-Secondary", detail: "At 49th and Cambie. 23,000+ students, university transfer, career, and continuing education." },
+                      {
+                        name: "Eric Hamber Secondary",
+                        type: "8-12 Public",
+                        detail:
+                          "Central corridor. Strong academics and athletics.",
+                      },
+                      {
+                        name: "Sir Winston Churchill Secondary",
+                        type: "8-12 Public",
+                        detail: "Serves the Oakridge-41st section.",
+                      },
+                      {
+                        name: "John Oliver Secondary",
+                        type: "8-12 Public",
+                        detail: "Southern corridor near Marine Drive.",
+                      },
+                      {
+                        name: "Langara College",
+                        type: "Post-Secondary",
+                        detail:
+                          "At 49th and Cambie. 23,000+ students, university transfer, career, and continuing education.",
+                      },
                     ].map((school, i, arr) => (
-                      <div key={school.name} className={`flex items-start gap-3 ${i < arr.length - 1 ? "pb-3 border-b border-warm-200" : ""}`}>
-                        <svg className="w-5 h-5 text-teal-600 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14l9-5-9-5-9 5 9 5z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                      <div
+                        key={school.name}
+                        className={`flex items-start gap-3 ${i < arr.length - 1 ? "pb-3 border-b border-warm-200" : ""}`}
+                      >
+                        <svg
+                          className="w-5 h-5 text-teal-600 mt-0.5 shrink-0"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M12 14l9-5-9-5-9 5 9 5z"
+                          />
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={1.5}
+                            d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"
+                          />
                         </svg>
                         <div>
-                          <p className="text-sm font-medium text-teal-950">{school.name} <span className="font-normal text-warm-500">({school.type})</span></p>
-                          <p className="text-sm text-warm-600">{school.detail}</p>
+                          <p className="text-sm font-medium text-teal-950">
+                            {school.name}{" "}
+                            <span className="font-normal text-warm-500">
+                              ({school.type})
+                            </span>
+                          </p>
+                          <p className="text-sm text-warm-600">
+                            {school.detail}
+                          </p>
                         </div>
                       </div>
                     ))}
@@ -395,16 +627,22 @@ export default async function CambieCorridorPage() {
                   Distinct experiences along the corridor&apos;s length.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Cambie Village (Broadway to 19th) has boutiques, bakeries, coffee shops, and restaurants in a walkable setting.
+                  Cambie Village (Broadway to 19th) has boutiques, bakeries,
+                  coffee shops, and restaurants in a walkable setting.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Oakridge Park at 41st will add 500,000+ square feet of retail and dining.
+                  Oakridge Park at 41st will add 500,000+ square feet of retail
+                  and dining.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Marine Gateway at the southern end is a thriving hub with cinema, grocery, restaurants, and services connected to Marine Drive SkyTrain.
+                  Marine Gateway at the southern end is a thriving hub with
+                  cinema, grocery, restaurants, and services connected to Marine
+                  Drive SkyTrain.
                 </p>
                 <p className="text-warm-600 leading-relaxed">
-                  Along 41st and 49th Avenues: Asian restaurants, specialty grocers, and services reflecting the corridor&apos;s cultural richness.
+                  Along 41st and 49th Avenues: Asian restaurants, specialty
+                  grocers, and services reflecting the corridor&apos;s cultural
+                  richness.
                 </p>
               </section>
 
@@ -454,8 +692,18 @@ export default async function CambieCorridorPage() {
                   className="inline-flex items-center gap-2 bg-teal-700 hover:bg-teal-800 text-white text-sm font-medium px-6 py-3 rounded-lg transition-colors"
                 >
                   Search Cambie Corridor Listings
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  <svg
+                    className="w-4 h-4"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M9 5l7 7-7 7"
+                    />
                   </svg>
                 </Link>
               </div>
@@ -467,17 +715,38 @@ export default async function CambieCorridorPage() {
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {[
-                    { title: "Cambie Corridor Rezoning 2025: What Homeowners Need to Know", slug: "cambie-corridor-rezoning-2025-what-homeowners-need-to-know", category: "Market Analysis" },
-                    { title: "Oakridge Park Spring 2026: Everything Opening This Year", slug: "oakridge-park-spring-2026-opening-guide", category: "Neighbourhoods" },
-                    { title: "Oakridge Park Redevelopment 2026: What Buyers Need to Know", slug: "oakridge-park-redevelopment-2026", category: "Market Analysis" },
-                    { title: "Presale vs. Resale Condos in Vancouver (2026)", slug: "resale-vs-presale-vancouver-condos-2026", category: "Buyer Resources" },
+                    {
+                      title:
+                        "Cambie Corridor Rezoning 2025: What Homeowners Need to Know",
+                      slug: "cambie-corridor-rezoning-2025-what-homeowners-need-to-know",
+                      category: "Market Analysis",
+                    },
+                    {
+                      title:
+                        "Oakridge Park Spring 2026: Everything Opening This Year",
+                      slug: "oakridge-park-spring-2026-opening-guide",
+                      category: "Neighbourhoods",
+                    },
+                    {
+                      title:
+                        "Oakridge Park Redevelopment 2026: What Buyers Need to Know",
+                      slug: "oakridge-park-redevelopment-2026",
+                      category: "Market Analysis",
+                    },
+                    {
+                      title: "Presale vs. Resale Condos in Vancouver (2026)",
+                      slug: "resale-vs-presale-vancouver-condos-2026",
+                      category: "Buyer Resources",
+                    },
                   ].map((post) => (
                     <Link
                       key={post.slug}
                       href={`/resources/blog/${post.slug}`}
                       className="block bg-warm-50 rounded-xl p-5 border border-warm-100 hover:border-teal-200 hover:bg-teal-50/30 transition-colors group"
                     >
-                      <span className="text-xs uppercase tracking-widest text-teal-600 font-semibold">{post.category}</span>
+                      <span className="text-xs uppercase tracking-widest text-teal-600 font-semibold">
+                        {post.category}
+                      </span>
                       <h3 className="font-serif text-base text-teal-900 mt-1 group-hover:text-teal-700 transition-colors leading-snug">
                         {post.title}
                       </h3>
@@ -487,7 +756,10 @@ export default async function CambieCorridorPage() {
               </section>
 
               {/* Homeowner guides (off-site) */}
-              <HomeownerGuides neighbourhood="cambie-corridor" className="mb-16" />
+              <HomeownerGuides
+                neighbourhood="cambie-corridor"
+                className="mb-16"
+              />
 
               {/* Related Neighbourhoods */}
               <section id="related" className="mb-16">
@@ -496,17 +768,35 @@ export default async function CambieCorridorPage() {
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {[
-                    { name: "Oakridge", slug: "oakridge", desc: "Adjacent station area with the massive Oakridge Park redevelopment and established residential streets." },
-                    { name: "South Cambie", slug: "south-cambie", desc: "Quiet tree-lined blocks between Queen Elizabeth Park and the corridor. Heritage homes and growing density." },
-                    { name: "Marpole", slug: "marpole", desc: "The corridor\u2019s southern gateway at Marine Drive. Rapid transformation with new condos, townhomes, and transit access." },
-                    { name: "Riley Park", slug: "riley-park", desc: "East of the corridor near Nat Bailey Stadium. Craftsman homes, Main Street shops, and strong community feel." },
+                    {
+                      name: "Oakridge",
+                      slug: "oakridge",
+                      desc: "Adjacent station area with the massive Oakridge Park redevelopment and established residential streets.",
+                    },
+                    {
+                      name: "South Cambie",
+                      slug: "south-cambie",
+                      desc: "Quiet tree-lined blocks between Queen Elizabeth Park and the corridor. Heritage homes and growing density.",
+                    },
+                    {
+                      name: "Marpole",
+                      slug: "marpole",
+                      desc: "The corridor\u2019s southern gateway at Marine Drive. Rapid transformation with new condos, townhomes, and transit access.",
+                    },
+                    {
+                      name: "Riley Park",
+                      slug: "riley-park",
+                      desc: "East of the corridor near Nat Bailey Stadium. Craftsman homes, Main Street shops, and strong community feel.",
+                    },
                   ].map((hood) => (
                     <Link
                       key={hood.slug}
                       href={`/neighborhoods/${hood.slug}`}
                       className="block bg-warm-50 hover:bg-warm-100 rounded-xl p-5 transition-colors"
                     >
-                      <p className="font-serif text-lg text-teal-700 mb-1">{hood.name}</p>
+                      <p className="font-serif text-lg text-teal-700 mb-1">
+                        {hood.name}
+                      </p>
                       <p className="text-xs text-warm-600">{hood.desc}</p>
                     </Link>
                   ))}

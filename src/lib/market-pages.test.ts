@@ -62,7 +62,7 @@ describe("getMarketPage", () => {
 
   it("states the benchmark, the direction, and the comparison in the summary", () => {
     const page = getMarketPage("kitsilano", "apartment")!;
-    expect(page.summary).toContain("$714K");
+    expect(page.summary).toContain("$683K");
     expect(page.summary).toContain("Kitsilano");
     // The comparison is the reason the page exists.
     expect(page.summary).toContain("Metro Vancouver");
@@ -241,7 +241,9 @@ describe("Aparna's commentary", () => {
     for (const page of pages) {
       for (const paragraph of page.commentary) {
         // Nothing can cost more than 100% less than something else.
-        expect(paragraph, page.path).not.toMatch(/\b(?:1\d\d|[2-9]\d\d)% less\b/);
+        expect(paragraph, page.path).not.toMatch(
+          /\b(?:1\d\d|[2-9]\d\d)% less\b/,
+        );
       }
     }
   });
