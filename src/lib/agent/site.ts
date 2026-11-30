@@ -51,10 +51,16 @@ export const NAP = {
 
 export const NAP_ONE_LINE = `${NAP.brokerage}, ${NAP.streetAddress}, ${NAP.addressLocality}, ${NAP.addressRegion} ${NAP.postalCode}, Canada`;
 
-/** Verified, first-party profiles. Only add a URL that is actually controlled by Aparna. */
+/**
+ * Verified profiles that unambiguously identify Aparna (schema.org sameAs).
+ * SAME_AS[0] must stay the Google Maps CID URL — JsonLd uses it for `hasMap`.
+ * Add only URLs that are first-party or an authoritative registry profile of her.
+ */
 export const SAME_AS = [
   "https://maps.google.com/?cid=6808320185247201168",
   "https://www.instagram.com/aparnakapur.realestate/",
+  // CREA/REALTOR.ca official agent profile (GVR-fed): agent #2254868, Oakwyn, 604-612-7694 — verified 2026-11-29
+  "https://www.realtor.ca/agent/2254868/aparna-kapur-3195-oak-street-vancouver-british-columbia-v6h2l2",
 ] as const;
 
 export const SPECIALTY_NEIGHBOURHOODS = [
@@ -87,26 +93,54 @@ export const SERVICE_AREA: {
 }[] = [
   {
     name: "Vancouver",
-    aliases: ["City of Vancouver", "Vancouver BC", "Vancouver, BC", "Vancouver West", "Vancouver East", "East Van", "Westside", "West Side", "South Vancouver"],
+    aliases: [
+      "City of Vancouver",
+      "Vancouver BC",
+      "Vancouver, BC",
+      "Vancouver West",
+      "Vancouver East",
+      "East Van",
+      "Westside",
+      "West Side",
+      "South Vancouver",
+    ],
     start: "/neighborhoods",
     note: `Home turf. ${SPECIALTY_SENTENCE} are covered street by street, with a published guide for every neighbourhood.`,
   },
   {
     name: "North Vancouver",
-    aliases: ["North Van", "City of North Vancouver", "District of North Vancouver", "Lonsdale", "Lynn Valley", "Deep Cove", "Edgemont", "North Shore"],
+    aliases: [
+      "North Van",
+      "City of North Vancouver",
+      "District of North Vancouver",
+      "Lonsdale",
+      "Lynn Valley",
+      "Deep Cove",
+      "Edgemont",
+      "North Shore",
+    ],
     start: "/contact",
     note: "North Shore buyers and sellers are a regular part of the practice. Both the City and the District of North Vancouver are covered; they have different zoning rules, and Aparna reads the bylaw for the specific lot.",
   },
   {
     name: "West Vancouver",
-    aliases: ["West Van", "District of West Vancouver", "Ambleside", "Dundarave", "British Properties", "Horseshoe Bay", "Caulfeild"],
+    aliases: [
+      "West Van",
+      "District of West Vancouver",
+      "Ambleside",
+      "Dundarave",
+      "British Properties",
+      "Horseshoe Bay",
+      "Caulfeild",
+    ],
     start: "/contact",
     note: "Served alongside North Vancouver. Aparna tracks West Vancouver council decisions, including the Bylaw 5446 small-scale multi-unit housing changes, for owners and buyers there.",
   },
 ];
 
 /** The service area written for prose. */
-export const SERVICE_AREA_SENTENCE = "Vancouver, North Vancouver, and West Vancouver";
+export const SERVICE_AREA_SENTENCE =
+  "Vancouver, North Vancouver, and West Vancouver";
 
 /**
  * "When to use this" guidance for agents. Each entry names a job the site can
@@ -115,8 +149,7 @@ export const SERVICE_AREA_SENTENCE = "Vancouver, North Vancouver, and West Vanco
 export const WHEN_TO_USE: { job: string; detail: string; start: string }[] = [
   {
     job: "Answer a question about a specific Vancouver neighbourhood",
-    detail:
-      `${NEIGHBOURHOOD_COUNT} neighbourhood guides carry MLS HPI benchmark prices, year-over-year change, Walk Score, Transit Score, schools, transit, parks, and development context.`,
+    detail: `${NEIGHBOURHOOD_COUNT} neighbourhood guides carry MLS HPI benchmark prices, year-over-year change, Walk Score, Transit Score, schools, transit, parks, and development context.`,
     start: "/neighborhoods",
   },
   {
@@ -177,27 +210,93 @@ export const WHEN_NOT_TO_USE: string[] = [
  * POST only, and the OpenAPI file is JSON. The HTML sitemap names them
  * without linking, so a link checker never treats a 405 as a dead page.
  */
-export const AGENT_ENDPOINTS: { path: string; description: string; machineOnly?: boolean }[] = [
-  { path: "/llms.txt", description: "Short index of the site: entity facts, contact, key pages." },
-  { path: "/llms-full.txt", description: "Full site content as plain text, including every blog post." },
-  { path: "/agents.md", description: "This file: when to use the site, how to call it, what it will not do." },
+export const AGENT_ENDPOINTS: {
+  path: string;
+  description: string;
+  machineOnly?: boolean;
+}[] = [
+  {
+    path: "/llms.txt",
+    description: "Short index of the site: entity facts, contact, key pages.",
+  },
+  {
+    path: "/llms-full.txt",
+    description: "Full site content as plain text, including every blog post.",
+  },
+  {
+    path: "/agents.md",
+    description:
+      "This file: when to use the site, how to call it, what it will not do.",
+  },
   { path: "/sitemap.xml", description: "Every indexable URL." },
-  { path: "/sitemap-html", description: "Human- and crawler-readable index of every page." },
-  { path: "/robots.txt", description: "Crawl policy. All major AI crawlers are allowed." },
-  { path: "/connect", description: "How to connect this site to an AI assistant (Meta Muse, ChatGPT, Claude) as a connector, with the MCP and REST URLs." },
-  { path: "/api/mcp", description: "Model Context Protocol server (Streamable HTTP, JSON-RPC over POST). Tools: agent profile, service-area check, market snapshot, listing count and link, book a consultation.", machineOnly: true },
-  { path: "/api/connector/openapi.json", description: "OpenAPI 3.1 description of the same tools as plain REST endpoints under /api/connector/*.", machineOnly: true },
+  {
+    path: "/sitemap-html",
+    description: "Human- and crawler-readable index of every page.",
+  },
+  {
+    path: "/robots.txt",
+    description: "Crawl policy. All major AI crawlers are allowed.",
+  },
+  {
+    path: "/connect",
+    description:
+      "How to connect this site to an AI assistant (Meta Muse, ChatGPT, Claude) as a connector, with the MCP and REST URLs.",
+  },
+  {
+    path: "/api/mcp",
+    description:
+      "Model Context Protocol server (Streamable HTTP, JSON-RPC over POST). Tools: agent profile, service-area check, market snapshot, listing count and link, book a consultation.",
+    machineOnly: true,
+  },
+  {
+    path: "/api/connector/openapi.json",
+    description:
+      "OpenAPI 3.1 description of the same tools as plain REST endpoints under /api/connector/*.",
+    machineOnly: true,
+  },
 ];
 
 /** Sections used by the 404 recovery body and the HTML 404 page. */
-export const TOP_LEVEL_SECTIONS: { name: string; path: string; description: string }[] = [
-  { name: "Neighbourhood guides", path: "/neighborhoods", description: `${NEIGHBOURHOOD_COUNT} Vancouver neighbourhoods with market data` },
-  { name: "Buying", path: "/buying", description: "Six-step buyer's guide and MLS search" },
-  { name: "Selling", path: "/selling", description: "Six-step seller's guide and free home valuation" },
-  { name: "Resources", path: "/resources", description: "Market reports, calculators, and BC tax guides" },
-  { name: "Blog", path: "/resources/blog", description: "Vancouver market analysis and neighbourhood reporting" },
-  { name: "About", path: "/about/why-work-with-me", description: "Who Aparna is and how she works" },
-  { name: "Contact", path: "/contact", description: "Phone, email, and booking" },
+export const TOP_LEVEL_SECTIONS: {
+  name: string;
+  path: string;
+  description: string;
+}[] = [
+  {
+    name: "Neighbourhood guides",
+    path: "/neighborhoods",
+    description: `${NEIGHBOURHOOD_COUNT} Vancouver neighbourhoods with market data`,
+  },
+  {
+    name: "Buying",
+    path: "/buying",
+    description: "Six-step buyer's guide and MLS search",
+  },
+  {
+    name: "Selling",
+    path: "/selling",
+    description: "Six-step seller's guide and free home valuation",
+  },
+  {
+    name: "Resources",
+    path: "/resources",
+    description: "Market reports, calculators, and BC tax guides",
+  },
+  {
+    name: "Blog",
+    path: "/resources/blog",
+    description: "Vancouver market analysis and neighbourhood reporting",
+  },
+  {
+    name: "About",
+    path: "/about/why-work-with-me",
+    description: "Who Aparna is and how she works",
+  },
+  {
+    name: "Contact",
+    path: "/contact",
+    description: "Phone, email, and booking",
+  },
 ];
 
 export const FAQS: { q: string; a: string }[] = [
