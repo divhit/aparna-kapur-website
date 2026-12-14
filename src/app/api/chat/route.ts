@@ -11,8 +11,90 @@ import { google } from "@ai-sdk/google";
 import { z } from "zod";
 import { pipeJsonRender } from "@json-render/core";
 import { realestateCatalog } from "@/lib/render/catalog";
+import {
+  AREA_BENCHMARKS,
+  REGION_BENCHMARKS,
+  HPI_RELEASE,
+  formatPrice,
+} from "@/lib/market-data";
+import { NEIGHBOURHOODS } from "@/lib/neighborhoods";
 
 export const maxDuration = 30;
+
+/**
+ * Market/neighbourhood facts for the system prompt, generated from the live
+ * GVR HPI data so the chat tracks each monthly update instead of drifting.
+ * Only the editorial blurb/vibe is static; every price comes from market-data.ts.
+ */
+const CHAT_AREAS: {
+  slug: string;
+  name: string;
+  blurb: string;
+  vibe: string;
+}[] = [
+  {
+    slug: "oakridge",
+    name: "Oakridge",
+    blurb: "Oakridge Park redevelopment, Canada Line",
+    vibe: "Modern & High-Growth",
+  },
+  {
+    slug: "marpole",
+    name: "Marpole",
+    blurb: "Most affordable westside",
+    vibe: "Affordable & Connected",
+  },
+  {
+    slug: "south-cambie",
+    name: "South Cambie",
+    blurb: "Heritage homes, Cambie Village",
+    vibe: "Heritage & Transit",
+  },
+  {
+    slug: "riley-park",
+    name: "Riley Park",
+    blurb: "Main Street, Nat Bailey",
+    vibe: "Arts & Community",
+  },
+  {
+    slug: "kerrisdale",
+    name: "Kerrisdale",
+    blurb: "Village feel, top schools",
+    vibe: "Classic & Established",
+  },
+  {
+    slug: "cambie-corridor",
+    name: "Cambie Corridor",
+    blurb: "Highest transit, new builds",
+    vibe: "Transit & New Build",
+  },
+];
+
+const pctYoY = (n: number) => `${n > 0 ? "+" : ""}${n.toFixed(1)}%`;
+
+const MARKET_DATA_SECTION = [
+  `== MARKET DATA (GVR MLS® HPI, ${HPI_RELEASE}) ==`,
+  `Metro Vancouver composite: ${formatPrice(REGION_BENCHMARKS.composite.price)} (${pctYoY(REGION_BENCHMARKS.composite.yoy)} YoY). Buyer-friendly market.`,
+  `Metro by type: Detached ${formatPrice(REGION_BENCHMARKS.detached.price)} (${pctYoY(REGION_BENCHMARKS.detached.yoy)}), Townhouse ${formatPrice(REGION_BENCHMARKS.townhouse.price)} (${pctYoY(REGION_BENCHMARKS.townhouse.yoy)}), Condo ${formatPrice(REGION_BENCHMARKS.apartment.price)} (${pctYoY(REGION_BENCHMARKS.apartment.yoy)}).`,
+].join("\n");
+
+const NEIGHBOURHOOD_DATA_SECTION = [
+  `== NEIGHBOURHOOD DATA (GVR MLS® HPI, ${HPI_RELEASE}) ==`,
+  ...CHAT_AREAS.map((a) => {
+    const b = AREA_BENCHMARKS[a.slug];
+    const n = NEIGHBOURHOODS[a.slug];
+    const parts = [
+      `composite ${formatPrice(b.composite.price)} (${pctYoY(b.composite.yoy)})`,
+    ];
+    if (b.detached) parts.push(`detached ${formatPrice(b.detached.price)}`);
+    if (b.townhouse) parts.push(`townhouse ${formatPrice(b.townhouse.price)}`);
+    if (b.apartment)
+      parts.push(
+        `condo ${formatPrice(b.apartment.price)} (${pctYoY(b.apartment.yoy)})`,
+      );
+    return `${a.name}: slug "${a.slug}", ${parts.join(", ")}, walk ${n.walkScore}, transit ${n.transitScore}. ${a.blurb}. Vibe: "${a.vibe}"`;
+  }),
+].join("\n");
 
 const NEIGHBOURHOOD_COORDS: Record<string, { lat: number; lng: number }> = {
   Oakridge: { lat: 49.2275, lng: -123.1167 },
@@ -144,18 +226,9 @@ ${realestateCatalog.prompt({
   ],
 })}
 
-== MARKET DATA (GVR MLS® HPI, January 2026) ==
-Metro Vancouver composite: $1.1M (-5.7% YoY). Buyer-friendly market.
-Van West: Detached $2.96M (-12.2%), Townhouse $1.40M (-5.2%), Condo $777K (-4.3%).
-Van East: Detached $1.70M (-8.1%), Townhouse $1.04M (-7.9%), Condo $639K (-8.3%).
+${MARKET_DATA_SECTION}
 
-== NEIGHBOURHOOD DATA (GVR MLS® HPI, January 2026) ==
-Oakridge: slug "oakridge", composite $1.49M (-2.8%), detached $3.36M, townhouse $1.64M, condo $998K (-8.0%), walk 78, transit 85. Oakridge Park redevelopment, Canada Line. Vibe: "Modern & High-Growth"
-Marpole: slug "marpole", composite $1.14M (-6.3%), detached $2.13M, townhouse $1.58M, condo $684K (-9.1%), walk 72, transit 78. Most affordable westside. Vibe: "Affordable & Connected"
-South Cambie: slug "south-cambie", composite $1.44M (-9.5%), detached $4.16M, townhouse $1.56M, condo $1.02M, walk 80, transit 82. Heritage homes, Cambie Village. Vibe: "Heritage & Transit"
-Riley Park: slug "riley-park", detached $1.70M, townhouse $1.04M, condo $639K, walk 82, transit 75. Main Street, Nat Bailey. Vibe: "Arts & Community"
-Kerrisdale: slug "kerrisdale", composite $1.90M (-19.2%), detached $2.98M, townhouse $1.66M, condo $974K, walk 85, transit 72. Village feel, top schools. Vibe: "Classic & Established"
-Cambie Corridor: slug "cambie-corridor", composite $1.46M (-6.1%), detached $2.43M, townhouse $1.75M, condo $1.01M, walk 81, transit 88. Highest transit, new builds. Vibe: "Transit & New Build"
+${NEIGHBOURHOOD_DATA_SECTION}
 
 == EXAMPLE FLOW ==
 
@@ -170,8 +243,6 @@ User: "Condos, around $900K"
 User: "Sure" (or any positive signal)
 → showContactCard({ summary: "Looking for a condo in Oakridge, budget ~$900K", budget: "~$900K", neighbourhood: "Oakridge", propertyType: "Condo" })
 → "Just drop your info below and Aparna will be in touch — she's very no-pressure and knows Oakridge inside out."`;
-
-
 
 export async function POST(req: Request) {
   const { messages }: { messages: UIMessage[] } = await req.json();
@@ -222,7 +293,7 @@ export async function POST(req: Request) {
           summary: z
             .string()
             .describe(
-              "Brief 1-2 sentence summary of what the user is looking for, written for Aparna to read"
+              "Brief 1-2 sentence summary of what the user is looking for, written for Aparna to read",
             ),
           budget: z
             .string()
@@ -244,7 +315,7 @@ export async function POST(req: Request) {
             .string()
             .optional()
             .describe(
-              "First-time buyer, investor, downsizing, relocating, etc."
+              "First-time buyer, investor, downsizing, relocating, etc.",
             ),
         }),
         execute: async (input) => ({ shown: true, ...input }),
@@ -272,7 +343,7 @@ export async function POST(req: Request) {
           slug: z
             .string()
             .describe(
-              "URL slug: oakridge, marpole, south-cambie, riley-park, kerrisdale, or cambie-corridor"
+              "URL slug: oakridge, marpole, south-cambie, riley-park, kerrisdale, or cambie-corridor",
             ),
         }),
         execute: async (input) => ({
@@ -287,7 +358,7 @@ export async function POST(req: Request) {
           query: z
             .string()
             .describe(
-              "Search query, e.g. 'Italian restaurants', 'coffee shops', 'yoga studios'"
+              "Search query, e.g. 'Italian restaurants', 'coffee shops', 'yoga studios'",
             ),
           neighbourhood: z
             .string()
@@ -328,7 +399,7 @@ export async function POST(req: Request) {
                     },
                   },
                 }),
-              }
+              },
             );
 
             const data = await res.json();
@@ -351,7 +422,7 @@ export async function POST(req: Request) {
                   name: chunk.maps.title,
                   mapsUrl: chunk.maps.uri,
                   placeId: chunk.maps.placeId || null,
-                })
+                }),
               );
 
             // Try to extract descriptions from the text response
@@ -367,7 +438,7 @@ export async function POST(req: Request) {
                       mapsUrl: string;
                       placeId: string | null;
                     },
-                    idx: number
+                    idx: number,
                   ) => {
                     // Match by name similarity
                     const match =
@@ -375,12 +446,10 @@ export async function POST(req: Request) {
                         (p: { name: string }) =>
                           p.name
                             .toLowerCase()
-                            .includes(
-                              place.name.toLowerCase().split(" ")[0]
-                            ) ||
+                            .includes(place.name.toLowerCase().split(" ")[0]) ||
                           place.name
                             .toLowerCase()
-                            .includes(p.name.toLowerCase().split(" ")[0])
+                            .includes(p.name.toLowerCase().split(" ")[0]),
                       ) || parsed[idx];
                     return {
                       ...place,
@@ -388,7 +457,7 @@ export async function POST(req: Request) {
                       rating: match?.rating || null,
                       type: match?.type || query,
                     };
-                  }
+                  },
                 );
               }
             } catch {
