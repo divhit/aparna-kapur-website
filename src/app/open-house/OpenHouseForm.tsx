@@ -13,6 +13,7 @@ export default function OpenHouseForm({
   const [email, setEmail] = useState("");
   const [hasRealtor, setHasRealtor] = useState<boolean | null>(null);
   const [realtorName, setRealtorName] = useState("");
+  const [emailConsent, setEmailConsent] = useState(false);
   const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
@@ -31,6 +32,7 @@ export default function OpenHouseForm({
       hasRealtor: hasRealtor === true,
       realtorName: realtorName.trim() || undefined,
       propertyAddress,
+      emailConsent,
     });
 
     setLoading(false);
@@ -164,6 +166,20 @@ export default function OpenHouseForm({
           />
         </div>
       )}
+
+      {/* Email consent (CASL express opt-in — unchecked by default, optional) */}
+      <label className="flex items-start gap-2.5 cursor-pointer pt-1">
+        <input
+          type="checkbox"
+          checked={emailConsent}
+          onChange={(e) => setEmailConsent(e.target.checked)}
+          className="mt-0.5 h-4 w-4 shrink-0 rounded border-warm-300 text-teal-700 focus:ring-teal-500/30"
+        />
+        <span className="text-xs text-warm-600 leading-snug">
+          Keep me posted on the Vancouver market and new listings from Aparna
+          Kapur, Oakwyn Realty. I can unsubscribe anytime.
+        </span>
+      </label>
 
       {/* Submit */}
       <button

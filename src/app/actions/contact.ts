@@ -101,10 +101,23 @@ type ChatLeadData = {
 };
 
 export async function submitChatLead(data: ChatLeadData) {
-  const { name, email, phone, summary, budget, neighbourhood, propertyType, timeline, buyerType } = data;
+  const {
+    name,
+    email,
+    phone,
+    summary,
+    budget,
+    neighbourhood,
+    propertyType,
+    timeline,
+    buyerType,
+  } = data;
 
   if (!name || (!email && !phone)) {
-    return { success: false, error: "Name and a way to reach you are required." };
+    return {
+      success: false,
+      error: "Name and a way to reach you are required.",
+    };
   }
 
   // Push to CRM + Google Sheet backup
@@ -139,7 +152,10 @@ export async function submitChatLead(data: ChatLeadData) {
   ].filter((d): d is { label: string; value: string } => Boolean(d));
 
   const detailRows = details
-    .map((d) => `<tr><td style="padding:8px;border-bottom:1px solid #eee;font-weight:bold;color:#555;">${d.label}</td><td style="padding:8px;border-bottom:1px solid #eee;">${d.value}</td></tr>`)
+    .map(
+      (d) =>
+        `<tr><td style="padding:8px;border-bottom:1px solid #eee;font-weight:bold;color:#555;">${d.label}</td><td style="padding:8px;border-bottom:1px solid #eee;">${d.value}</td></tr>`,
+    )
     .join("");
 
   const html = `
@@ -168,7 +184,13 @@ export async function submitChatLead(data: ChatLeadData) {
     console.log("=== CHAT LEAD ===");
     console.log("Name:", name, "| Phone:", phone, "| Email:", email);
     console.log("Summary:", summary);
-    console.log("Details:", { budget, neighbourhood, propertyType, timeline, buyerType });
+    console.log("Details:", {
+      budget,
+      neighbourhood,
+      propertyType,
+      timeline,
+      buyerType,
+    });
     console.log("================");
     return { success: true };
   }
@@ -195,7 +217,13 @@ export async function submitChatLead(data: ChatLeadData) {
       console.log("=== CHAT LEAD (email failed) ===");
       console.log("Name:", name, "| Phone:", phone, "| Email:", email);
       console.log("Summary:", summary);
-      console.log("Details:", { budget, neighbourhood, propertyType, timeline, buyerType });
+      console.log("Details:", {
+        budget,
+        neighbourhood,
+        propertyType,
+        timeline,
+        buyerType,
+      });
       console.log("================");
     }
 
@@ -206,7 +234,13 @@ export async function submitChatLead(data: ChatLeadData) {
     console.log("=== CHAT LEAD (email failed) ===");
     console.log("Name:", name, "| Phone:", phone, "| Email:", email);
     console.log("Summary:", summary);
-    console.log("Details:", { budget, neighbourhood, propertyType, timeline, buyerType });
+    console.log("Details:", {
+      budget,
+      neighbourhood,
+      propertyType,
+      timeline,
+      buyerType,
+    });
     console.log("================");
     return { success: true };
   }
@@ -219,13 +253,30 @@ type OpenHouseData = {
   hasRealtor: boolean;
   realtorName?: string;
   propertyAddress: string;
+  emailConsent?: boolean;
 };
 
 export async function submitOpenHouseSignIn(data: OpenHouseData) {
-  const { name, email, phone, hasRealtor, realtorName, propertyAddress } = data;
+  const {
+    name,
+    email,
+    phone,
+    hasRealtor,
+    realtorName,
+    propertyAddress,
+    emailConsent,
+  } = data;
+
+  // CASL record: capture exactly what was consented to, so express consent is provable.
+  const consentNote = emailConsent
+    ? ` Email marketing consent: GRANTED via open-house sign-in opt-in ("Keep me posted on the Vancouver market and new listings from Aparna Kapur, Oakwyn Realty").`
+    : ` Email marketing consent: not given.`;
 
   if (!name || !phone || !email) {
-    return { success: false, error: "Name, email, and phone number are required." };
+    return {
+      success: false,
+      error: "Name, email, and phone number are required.",
+    };
   }
 
   // Push to CRM (await so serverless doesn't exit early)
@@ -237,10 +288,15 @@ export async function submitOpenHouseSignIn(data: OpenHouseData) {
     phone: phone || undefined,
     contact_type: "buyer",
     lead_source: "open_house",
-    tags: [`Open House: ${propertyAddress}`],
-    notes: hasRealtor
-      ? `Has realtor${realtorName ? `: ${realtorName}` : ""}. Visited open house at ${propertyAddress}.`
-      : `No realtor. Visited open house at ${propertyAddress}.`,
+    tags: [
+      `Open House: ${propertyAddress}`,
+      emailConsent ? "Email consent: granted" : "Email consent: none",
+    ],
+    notes:
+      (hasRealtor
+        ? `Has realtor${realtorName ? `: ${realtorName}` : ""}. Visited open house at ${propertyAddress}.`
+        : `No realtor. Visited open house at ${propertyAddress}.`) +
+      consentNote,
     has_realtor: hasRealtor,
     realtor_name: realtorName || undefined,
   });
@@ -282,6 +338,7 @@ export async function submitOpenHouseSignIn(data: OpenHouseData) {
                 <tr><td style="padding:8px;border-bottom:1px solid #eee;font-weight:bold;">Phone</td><td style="padding:8px;border-bottom:1px solid #eee;"><a href="tel:${phone}">${phone}</a></td></tr>
                 ${email ? `<tr><td style="padding:8px;border-bottom:1px solid #eee;font-weight:bold;">Email</td><td style="padding:8px;border-bottom:1px solid #eee;"><a href="mailto:${email}">${email}</a></td></tr>` : `<tr><td style="padding:8px;border-bottom:1px solid #eee;font-weight:bold;">Email</td><td style="padding:8px;border-bottom:1px solid #eee;">Not provided</td></tr>`}
                 <tr><td style="padding:8px;border-bottom:1px solid #eee;font-weight:bold;">Working with a Realtor?</td><td style="padding:8px;border-bottom:1px solid #eee;">${hasRealtor ? `Yes${realtorName ? ` — ${realtorName}` : ""}` : "No"}</td></tr>
+                <tr><td style="padding:8px;border-bottom:1px solid #eee;font-weight:bold;">Email updates consent</td><td style="padding:8px;border-bottom:1px solid #eee;">${emailConsent ? "✅ Yes — opted in" : "No"}</td></tr>
               </table>
               <p style="color:#888;font-size:12px;margin-top:20px;">Signed in at ${new Date().toISOString()}</p>
             </div>
