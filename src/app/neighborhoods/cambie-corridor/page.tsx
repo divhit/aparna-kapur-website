@@ -16,7 +16,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Cambie Corridor Homes for Sale | Vancouver Area Guide",
   description:
-    "Cambie Corridor homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.47M, -4.6% year over year, plus schools, transit, and local detail.",
+    "Cambie Corridor homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.56M, +3.0% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Cambie Corridor Vancouver real estate",
     "Cambie Corridor condos for sale",
@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "What is the average home price in Cambie Corridor, Vancouver?",
     answer:
-      "The composite benchmark price in Cambie Corridor is $1.47M (October 2026). Condos average around $1.00M, townhomes $1.51M, and detached homes $2.47M. Prices vary by proximity to SkyTrain stations and development nodes. Contact Aparna Kapur at 604-612-7694 for a current market evaluation tailored to your budget and goals.",
+      "The composite benchmark price in Cambie Corridor is $1.56M (November 2026). Condos average around $966K, townhomes $1.52M, and detached homes $2.85M. Prices vary by proximity to SkyTrain stations and development nodes. Contact Aparna Kapur at 604-612-7694 for a current market evaluation tailored to your budget and goals.",
   },
   {
     question: "What is the Cambie Corridor rezoning?",
@@ -312,17 +312,17 @@ export default async function CambieCorridorPage() {
                     {
                       type: "Condominiums",
                       range: "$650K - $1.3M",
-                      desc: "Most common type. Benchmark: $1.00M. Modern amenities, open layouts, strong rental potential.",
+                      desc: "Most common type. Benchmark: $966K. Modern amenities, open layouts, strong rental potential.",
                     },
                     {
                       type: "Townhomes",
                       range: "$1.3M - $2.0M",
-                      desc: "Popular family option. Benchmark: $1.51M. Many offer 3-bedroom layouts with private outdoor space.",
+                      desc: "Popular family option. Benchmark: $1.52M. Many offer 3-bedroom layouts with private outdoor space.",
                     },
                     {
                       type: "Detached Homes",
                       range: "$2.0M - $3.5M+",
-                      desc: "Few remain on side streets. Benchmark: $2.47M. Many carry development potential under Corridor Plan rezoning.",
+                      desc: "Few remain on side streets. Benchmark: $2.85M. Many carry development potential under Corridor Plan rezoning.",
                     },
                   ].map((item) => (
                     <div
@@ -342,7 +342,7 @@ export default async function CambieCorridorPage() {
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Composite benchmark: $1.47M (October 2026, -4.6% YoY). The
+                  Composite benchmark: $1.56M (November 2026, +3.0% YoY). The
                   northern end near Broadway commands premium prices. The
                   southern end near Marine Drive and Langara offers more
                   affordable entry.

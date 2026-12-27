@@ -15,7 +15,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Hastings-Sunrise | Real Estate Guide",
   description:
-    "Hastings-Sunrise homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.35M, -10.3% year over year, plus schools, transit, and local detail.",
+    "Hastings-Sunrise homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.35M, -2.3% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Hastings-Sunrise Vancouver real estate",
     "Hastings-Sunrise homes for sale",
@@ -37,7 +37,7 @@ const faqs = [
   {
     question: "How much does a home cost in Hastings-Sunrise Vancouver?",
     answer:
-      "The composite benchmark is approximately $1.2M. Detached homes (character homes and newer builds) range from $1.2M to $1.7M. Condos run $450K to $750K, townhomes $800K to $1.2M. Notably better value than comparable west-side areas, making it popular with young families and investors.",
+      "The composite benchmark is approximately $1.35M. Detached homes (character homes and newer builds) range from $1.2M to $1.7M. Condos run $450K to $750K, townhomes $800K to $1.2M. Notably better value than comparable west-side areas, making it popular with young families and investors.",
   },
   {
     question: "What is there to do near Hastings-Sunrise?",

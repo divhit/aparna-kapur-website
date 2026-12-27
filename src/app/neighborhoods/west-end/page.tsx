@@ -15,7 +15,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "West End Vancouver | Real Estate Guide",
   description:
-    "West End homes for sale in Vancouver. MLS\u00ae HPI benchmark $610K, -9.4% year over year, plus schools, transit, and local detail.",
+    "West End homes for sale in Vancouver. MLS\u00ae HPI benchmark $597K, -6.0% year over year, plus schools, transit, and local detail.",
   keywords: [
     "West End Vancouver real estate",
     "West End Vancouver condos for sale",
@@ -37,7 +37,7 @@ const faqs = [
   {
     question: "How much does a condo cost in the West End?",
     answer:
-      "The composite benchmark is approximately $680K. Studios range from $350K to $450K, one-bedrooms from $500K to $650K, and two-bedrooms from $700K to $1M. Larger or renovated units with ocean or park views can reach $1M to $1.5M. Prices run lower than Coal Harbour or Yaletown due to older building stock, but many buyers see this as excellent value for the location.",
+      "The composite benchmark is approximately $597K. Studios range from $350K to $450K, one-bedrooms from $500K to $650K, and two-bedrooms from $700K to $1M. Larger or renovated units with ocean or park views can reach $1M to $1.5M. Prices run lower than Coal Harbour or Yaletown due to older building stock, but many buyers see this as excellent value for the location.",
   },
   {
     question: "What is Davie Village?",
@@ -230,7 +230,7 @@ export default async function WestEndPage() {
                 </p>
                 <div className="space-y-4 mb-6">
                   {[
-                    { type: "Condominiums", range: "$350K - $1M", desc: "Compact studios start around $350K, spacious two-bedrooms reach $1M. Benchmark is approximately $680K. Older buildings (1960s-1980s) offer lower entry points; newer or renovated units command premiums." },
+                    { type: "Condominiums", range: "$350K - $1M", desc: "Compact studios start around $350K, spacious two-bedrooms reach $1M. Benchmark is approximately $597K. Older buildings (1960s-1980s) offer lower entry points; newer or renovated units command premiums." },
                     { type: "Ocean View Units", range: "$700K - $1.5M", desc: "Views of English Bay, the North Shore mountains, or Stanley Park carry significant premiums. South and west-facing higher floors along Beach Avenue and Pacific Street are most sought after." },
                     { type: "Heritage Conversions", range: "$500K - $900K", desc: "A small number of heritage homes converted into multi-unit residences. Character and charm that new construction cannot replicate. Limited supply attracts buyers seeking something distinctive." },
                   ].map((item) => (

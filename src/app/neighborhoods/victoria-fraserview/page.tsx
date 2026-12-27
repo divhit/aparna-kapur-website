@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Victoria-Fraserview | Real Estate Guide",
   description:
-    "Victoria-Fraserview homes for sale in Vancouver. MLS\u00ae HPI benchmark $2.00M, -9.6% year over year, plus schools, transit, and local detail.",
+    "Victoria-Fraserview homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.79M, -9.7% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Victoria-Fraserview Vancouver",
     "Victoria-Fraserview real estate",

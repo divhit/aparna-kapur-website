@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Arbutus Ridge | Real Estate Guide",
   description:
-    "Arbutus Ridge homes for sale in Vancouver. MLS\u00ae HPI benchmark $3.05M, -10.4% year over year, plus schools, transit, and local detail.",
+    "Arbutus Ridge homes for sale in Vancouver. MLS\u00ae HPI benchmark $3.16M, -4.3% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Arbutus Ridge Vancouver",
     "Arbutus Ridge real estate",

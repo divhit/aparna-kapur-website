@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Kitsilano Vancouver | Real Estate Guide 2026",
   description:
-    "Kitsilano homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.30M, -3.3% year over year, plus schools, transit, and local detail.",
+    "Kitsilano homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.25M, -6.5% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Kitsilano Vancouver",
     "Kitsilano real estate",

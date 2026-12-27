@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Mount Pleasant | Real Estate Guide",
   description:
-    "Mount Pleasant homes for sale in Vancouver. MLS\u00ae HPI benchmark $808K, -10.7% year over year, plus schools, transit, and local detail.",
+    "Mount Pleasant homes for sale in Vancouver. MLS\u00ae HPI benchmark $819K, -2.3% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Mount Pleasant Vancouver",
     "Mount Pleasant real estate",
@@ -97,7 +97,7 @@ export default function MountPleasantPage() {
           </blockquote>
 
           <p className="text-warm-700 leading-relaxed mb-6">
-            Composite benchmark: <strong>$850K</strong>, undercutting Kits and
+            Composite benchmark: <strong>$819K</strong>, undercutting Kits and
             Fairview with similar walkability and better transit. Condos
             run <strong>$550K to $1M</strong> along the Main and Broadway
             corridors. Townhomes sit at <strong>$1M to $1.5M</strong>. The

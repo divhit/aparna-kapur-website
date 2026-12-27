@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "What is the average home price in Riley Park, Vancouver?",
     answer:
-      "As of October 2026, the GVR MLS\u00ae HPI Main sub-area (which covers Riley Park) composite benchmark is $1.58M. The Main sub-area detached benchmark is $1.97M, apartments around $982K, and townhomes around $1.08M. Heritage character homes near Main Street can exceed $2.5M. For a personalized Riley Park market analysis, contact Aparna Kapur at 604-612-7694.",
+      "As of November 2026, the GVR MLS\u00ae HPI Main sub-area (which covers Riley Park) composite benchmark is $1.68M. The Main sub-area detached benchmark is $2.06M, apartments around $1.01M, and townhomes around $1.11M. Heritage character homes near Main Street can exceed $2.5M. For a personalized Riley Park market analysis, contact Aparna Kapur at 604-612-7694.",
   },
   {
     question: "Is Riley Park a good neighbourhood to buy in?",
@@ -261,17 +261,17 @@ export default async function RileyParkPage() {
                     {
                       type: "Character Homes",
                       range: "$1.4M - $2.5M+",
-                      desc: "Original Craftsman bungalows, Vancouver Specials, and heritage homes on established lots. Main sub-area detached benchmark: $1.97M.",
+                      desc: "Original Craftsman bungalows, Vancouver Specials, and heritage homes on established lots. Main sub-area detached benchmark: $2.06M.",
                     },
                     {
                       type: "Duplexes & Townhomes",
                       range: "$850K - $1.4M",
-                      desc: "Side-by-side and stacked duplexes, plus newer townhome developments. Main sub-area townhome benchmark: $1.08M.",
+                      desc: "Side-by-side and stacked duplexes, plus newer townhome developments. Main sub-area townhome benchmark: $1.11M.",
                     },
                     {
                       type: "Condos & Apartments",
                       range: "$450K - $800K",
-                      desc: "Low-rise and mid-rise buildings, many along or near Main Street. Main sub-area apartment benchmark: $982K.",
+                      desc: "Low-rise and mid-rise buildings, many along or near Main Street. Main sub-area apartment benchmark: $1.01M.",
                     },
                   ].map((item) => (
                     <div
@@ -291,8 +291,8 @@ export default async function RileyParkPage() {
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  Main sub-area composite benchmark: $1.58M (October 2026, -2.5%
-                  YoY). Main sub-area detached benchmark: $1.97M. Character
+                  Main sub-area composite benchmark: $1.68M (November 2026, +4.2%
+                  YoY). Main sub-area detached benchmark: $2.06M. Character
                   homes in prime locations can exceed $2.5M. Demand outpaces
                   supply, especially for well-maintained heritage homes. Main
                   Street proximity commands a premium.

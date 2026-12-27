@@ -131,11 +131,11 @@ export default function SellingPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { name: "Oakridge", slug: "oakridge", price: "$1.49M", trend: "Strong demand from Oakridge Park redevelopment" },
-              { name: "Marpole", slug: "marpole", price: "$1.14M", trend: "Growing buyer interest, Marine Drive revitalization" },
-              { name: "South Cambie", slug: "south-cambie", price: "$1.44M", trend: "Cambie Corridor densification driving values" },
-              { name: "Kerrisdale", slug: "kerrisdale", price: "$1.90M", trend: "Established prestige, consistent high-end demand" },
-              { name: "Riley Park", slug: "riley-park", price: "$639K condos", trend: "Popular with first-time buyers, Main Street proximity" },
+              { name: "Oakridge", slug: "oakridge", price: "$1.37M", trend: "Strong demand from Oakridge Park redevelopment" },
+              { name: "Marpole", slug: "marpole", price: "$1.04M", trend: "Growing buyer interest, Marine Drive revitalization" },
+              { name: "South Cambie", slug: "south-cambie", price: "$1.37M", trend: "Cambie Corridor densification driving values" },
+              { name: "Kerrisdale", slug: "kerrisdale", price: "$1.77M", trend: "Established prestige, consistent high-end demand" },
+              { name: "Riley Park", slug: "riley-park", price: "$1.68M", trend: "Popular with first-time buyers, Main Street proximity" },
               { name: "Kitsilano", slug: "kitsilano", price: "Premium west-side", trend: "Beach lifestyle, strong rental and resale demand" },
             ].map((hood) => (
               <Link

@@ -15,7 +15,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Downtown Vancouver | Real Estate Guide",
   description:
-    "Downtown homes for sale in Vancouver. MLS\u00ae HPI benchmark $613K, -7.6% year over year, plus schools, transit, and local detail.",
+    "Downtown homes for sale in Vancouver. MLS\u00ae HPI benchmark $608K, -4.8% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Downtown Vancouver real estate",
     "Downtown Vancouver condos for sale",
@@ -37,7 +37,7 @@ const faqs = [
   {
     question: "How much does a condo cost in Downtown Vancouver?",
     answer:
-      "The composite benchmark price is approximately $750K. One-bedrooms typically range from $500K to $700K, two-bedrooms from $750K to $1.2M. Luxury penthouses in Coal Harbour, Yaletown, and along the waterfront command $2M to $10M+ depending on views, floor area, and building prestige. Options span from compact studio investments to full-floor penthouse residences.",
+      "The composite benchmark price is approximately $608K. One-bedrooms typically range from $500K to $700K, two-bedrooms from $750K to $1.2M. Luxury penthouses in Coal Harbour, Yaletown, and along the waterfront command $2M to $10M+ depending on views, floor area, and building prestige. Options span from compact studio investments to full-floor penthouse residences.",
   },
   {
     question: "What is transit like in Downtown Vancouver?",

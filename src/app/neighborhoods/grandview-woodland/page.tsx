@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Grandview-Woodland | Real Estate Guide",
   description:
-    "Grandview-Woodland homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.31M, -6.7% year over year, plus schools, transit, and local detail.",
+    "Grandview-Woodland homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.11M, -19.1% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Grandview-Woodland Vancouver",
     "Grandview-Woodland real estate",

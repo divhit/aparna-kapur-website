@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Dunbar-Southlands | Real Estate Guide",
   description:
-    "Dunbar-Southlands homes for sale in Vancouver. MLS\u00ae HPI benchmark $2.64M, -5.7% year over year, plus schools, transit, and local detail.",
+    "Dunbar-Southlands homes for sale in Vancouver. MLS\u00ae HPI benchmark $2.32M, -13.6% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Dunbar-Southlands Vancouver",
     "Dunbar real estate",
@@ -96,7 +96,7 @@ export default function DunbarSouthlandsPage() {
           </blockquote>
 
           <p className="text-warm-700 leading-relaxed mb-6">
-            Composite benchmark: <strong>$2.5M</strong>. Typical Dunbar homes
+            Composite benchmark: <strong>$2.32M</strong>. Typical Dunbar homes
             are character houses or modern rebuilds on 33-by-122-foot lots,
             priced from <strong>$2.5M to $5M+</strong>. Southlands equestrian
             properties push well beyond that. Townhomes near the village

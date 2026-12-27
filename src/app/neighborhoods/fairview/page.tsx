@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Fairview Vancouver | Real Estate Guide",
   description:
-    "Fairview homes for sale in Vancouver. MLS\u00ae HPI benchmark $892K, +0.1% year over year, plus schools, transit, and local detail.",
+    "Fairview homes for sale in Vancouver. MLS\u00ae HPI benchmark $833K, +0.1% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Fairview Vancouver",
     "Fairview real estate",
@@ -95,7 +95,7 @@ export default function FairviewPage() {
           </blockquote>
 
           <p className="text-warm-700 leading-relaxed mb-6">
-            Composite benchmark: <strong>$900K</strong>, remarkably reasonable
+            Composite benchmark: <strong>$833K</strong>, remarkably reasonable
             for city-centre living with two SkyTrain lines. Condos dominate
             at <strong>$550K to $1.2M</strong> depending on age, size, and
             proximity to the water. Transit-oriented townhomes run{" "}

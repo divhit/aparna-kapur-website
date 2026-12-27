@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Kensington-Cedar Cottage | Real Estate",
   description:
-    "Kensington-Cedar Cottage homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.41M, -1.2% year over year, plus schools, transit, and local detail.",
+    "Kensington-Cedar Cottage homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.35M, -5.3% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Kensington-Cedar Cottage Vancouver",
     "Kensington-Cedar Cottage real estate",

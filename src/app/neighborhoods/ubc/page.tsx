@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "UBC Vancouver | Real Estate Guide",
   description:
-    "UBC homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.13M, -4.9% year over year, plus schools, transit, and local detail.",
+    "UBC homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.04M, -8.2% year over year, plus schools, transit, and local detail.",
   keywords: [
     "UBC Vancouver",
     "UBC real estate",

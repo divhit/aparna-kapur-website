@@ -332,43 +332,43 @@ export const FAQS: { q: string; a: string }[] = [
  * Update this when the Greater Vancouver REALTORS monthly release lands.
  */
 export const MARKET_SNAPSHOT = {
-  label: "October 2026",
-  heading: "October 2026, Vancouver",
-  source: "Greater Vancouver REALTORS® • MLS® HPI • October 2026",
+  label: "November 2026",
+  heading: "November 2026, Vancouver",
+  source: "Greater Vancouver REALTORS® • MLS® HPI • November 2026",
   metrics: [
     {
-      context: "Down 5.2% year-over-year",
-      value: "$1.07M",
+      context: "Down 5.6% year-over-year",
+      value: "$1.06M",
       label: "Composite Benchmark Price",
       labelLines: ["Composite", "Benchmark Price"],
     },
     {
-      context: "Down 0.7% from September",
-      value: "-0.7%",
+      context: "Down 0.6% from October",
+      value: "-0.6%",
       label: "Composite Benchmark Month-Over-Month",
       labelLines: ["Composite Benchmark", "Month-Over-Month"],
     },
     {
-      context: "24% above 10-yr avg",
-      value: "15,688",
+      context: "25% above 10-yr avg",
+      value: "14,639",
       label: "Active Listings",
       labelLines: ["Active", "Listings"],
     },
     {
       context: "Fewer than last year",
-      value: "-4.3%",
+      value: "-3.4%",
       label: "Active Listings Year-Over-Year",
       labelLines: ["Active Listings", "Year-Over-Year"],
     },
     {
       context: "Fewer than last year",
-      value: "-11.6%",
-      label: "New Listings vs. October 2025",
-      labelLines: ["New Listings vs.", "October 2025"],
+      value: "-1.3%",
+      label: "New Listings vs. November 2025",
+      labelLines: ["New Listings vs.", "November 2025"],
     },
     {
       context: "Balanced territory",
-      value: "13.4%",
+      value: "12.4%",
       label: "Sales-to-Active Ratio",
       labelLines: ["Sales-to-Active", "Ratio"],
     },
@@ -381,10 +381,10 @@ export const MARKET_SNAPSHOT = {
  * asking "what is a Vancouver townhouse worth" gets a figure with a date on it.
  */
 export const BENCHMARKS_BY_TYPE = [
-  { type: "Composite", price: "$1,068,600", yoy: "-5.2%", mom: "-0.7%" },
-  { type: "Detached", price: "$1,775,200", yoy: "-7.0%", mom: "-0.5%" },
-  { type: "Townhouse", price: "$1,006,500", yoy: "-5.5%", mom: "-1.0%" },
-  { type: "Apartment", price: "$673,400", yoy: "-5.9%", mom: "-1.3%" },
+  { type: "Composite", price: "$1,055,300", yoy: "-5.6%", mom: "-0.6%" },
+  { type: "Detached", price: "$1,767,800", yoy: "-6.7%", mom: "-0.1%" },
+  { type: "Townhouse", price: "$986,000", yoy: "-6.8%", mom: "-1.4%" },
+  { type: "Apartment", price: "$663,600", yoy: "-6.7%", mom: "-1.1%" },
 ] as const;
 
 /**
@@ -393,4 +393,4 @@ export const BENCHMARKS_BY_TYPE = [
  * Summary. Stated separately from MARKET_SNAPSHOT so a month where sub-area
  * data lags the region-wide release is visible rather than implied away.
  */
-export const NEIGHBOURHOOD_DATA_VINTAGE = "October 2026";
+export const NEIGHBOURHOOD_DATA_VINTAGE = "November 2026";

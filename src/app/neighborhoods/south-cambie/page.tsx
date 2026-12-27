@@ -14,7 +14,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "South Cambie Vancouver Homes for Sale | Prices & Area Guide",
   description:
-    "South Cambie homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.39M, -3.2% year over year, plus schools, transit, and local detail.",
+    "South Cambie homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.37M, -5.5% year over year, plus schools, transit, and local detail.",
   keywords: [
     "South Cambie Vancouver real estate",
     "South Cambie homes for sale",
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "What is the average home price in South Cambie, Vancouver?",
     answer:
-      "The GVR MLS\u00ae HPI composite benchmark for South Cambie is $1.39M (October 2026). Condos average around $1.03M, townhomes $1.33M, and detached homes $4.01M. Prices vary by property type, lot size, and proximity to SkyTrain. Contact Aparna Kapur at 604-612-7694 for a current market analysis tailored to your property or purchase goals.",
+      "The GVR MLS\u00ae HPI composite benchmark for South Cambie is $1.37M (November 2026). Condos average around $963K, townhomes $1.41M, and detached homes $4.55M. Prices vary by property type, lot size, and proximity to SkyTrain. Contact Aparna Kapur at 604-612-7694 for a current market analysis tailored to your property or purchase goals.",
   },
   {
     question: "Is South Cambie a good neighbourhood to buy in?",
@@ -267,17 +267,17 @@ export default async function SouthCambiePage() {
                     {
                       type: "Condominiums",
                       range: "$650K - $1.3M",
-                      desc: "Modern units near SkyTrain along the Cambie Corridor. GVR benchmark: $1.03M. Attractive to first-time buyers and investors.",
+                      desc: "Modern units near SkyTrain along the Cambie Corridor. GVR benchmark: $963K. Attractive to first-time buyers and investors.",
                     },
                     {
                       type: "Townhomes",
                       range: "$1.2M - $1.8M",
-                      desc: "Well-designed complexes, many from the Cambie Corridor Plan. GVR benchmark: $1.33M. Popular with young families.",
+                      desc: "Well-designed complexes, many from the Cambie Corridor Plan. GVR benchmark: $1.41M. Popular with young families.",
                     },
                     {
                       type: "Detached Homes",
                       range: "$2.5M - $5.0M+",
-                      desc: "Heritage homes and newer builds on generous lots. GVR benchmark: $4.01M. Many offer renovation or laneway suite potential.",
+                      desc: "Heritage homes and newer builds on generous lots. GVR benchmark: $4.55M. Many offer renovation or laneway suite potential.",
                     },
                   ].map((item) => (
                     <div
@@ -297,8 +297,8 @@ export default async function SouthCambiePage() {
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  GVR MLS® HPI composite benchmark: $1.39M (October 2026, -3.2%
-                  YoY). Detached benchmark: $4.01M. Long-term appreciation
+                  GVR MLS® HPI composite benchmark: $1.37M (November 2026, -5.5%
+                  YoY). Detached benchmark: $4.55M. Long-term appreciation
                   driven by the Canada Line, controlled densification, and Queen
                   Elizabeth Park.
                 </p>

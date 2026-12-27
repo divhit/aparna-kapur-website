@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Killarney Vancouver | Real Estate Guide",
   description:
-    "Killarney homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.51M, -8.2% year over year, plus schools, transit, and local detail.",
+    "Killarney homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.41M, -11.0% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Killarney Vancouver",
     "Killarney real estate",

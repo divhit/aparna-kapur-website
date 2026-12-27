@@ -12,7 +12,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Renfrew-Collingwood | Real Estate Guide",
   description:
-    "Renfrew-Collingwood homes for sale in Vancouver. MLS\u00ae HPI benchmark $834K, -7.1% year over year, plus schools, transit, and local detail.",
+    "Renfrew-Collingwood homes for sale in Vancouver. MLS\u00ae HPI benchmark $824K, -5.6% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Renfrew-Collingwood Vancouver",
     "Renfrew-Collingwood real estate",

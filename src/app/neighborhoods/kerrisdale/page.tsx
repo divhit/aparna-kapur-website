@@ -15,7 +15,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Kerrisdale Vancouver Homes for Sale | Prices & Area Guide",
   description:
-    "Kerrisdale homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.92M, -8.6% year over year, plus schools, transit, and local detail.",
+    "Kerrisdale homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.77M, -14.7% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Kerrisdale Vancouver real estate",
     "Kerrisdale homes for sale",
@@ -32,7 +32,7 @@ const faqs = [
   {
     question: "What is the average home price in Kerrisdale, Vancouver?",
     answer:
-      "As of October 2026, GVR MLS\u00ae HPI benchmarks place Kerrisdale detached homes at approximately $2.88M, condos at $955K, and townhomes at $1.45M. Heritage estates on larger lots can exceed $5M. For a personalized market assessment, contact Aparna Kapur at 604-612-7694.",
+      "As of November 2026, GVR MLS\u00ae HPI benchmarks place Kerrisdale detached homes at approximately $2.59M, condos at $934K, and townhomes at $1.45M. Heritage estates on larger lots can exceed $5M. For a personalized market assessment, contact Aparna Kapur at 604-612-7694.",
   },
   {
     question: "Is Kerrisdale a good neighbourhood to buy in?",
@@ -264,12 +264,12 @@ export default async function KerrisdalePage() {
                     {
                       type: "Detached Homes",
                       range: "$2.5M - $4.5M+",
-                      desc: "Heritage and character homes on generous lots. Benchmark: $2.88M. Tudor, Georgian, and craftsman styles.",
+                      desc: "Heritage and character homes on generous lots. Benchmark: $2.59M. Tudor, Georgian, and craftsman styles.",
                     },
                     {
                       type: "Condominiums",
                       range: "$600K - $1.3M",
-                      desc: "Concentrated along 41st Avenue and West Boulevard. Benchmark: $955K. Popular with retirees and professionals.",
+                      desc: "Concentrated along 41st Avenue and West Boulevard. Benchmark: $934K. Popular with retirees and professionals.",
                     },
                     {
                       type: "Townhomes",

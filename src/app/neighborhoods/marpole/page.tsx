@@ -16,7 +16,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Marpole Vancouver Homes for Sale | Prices & Area Guide",
   description:
-    "Marpole homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.07M, -7.3% year over year, plus schools, transit, and local detail.",
+    "Marpole homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.04M, -9.2% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Marpole Vancouver real estate",
     "Marpole homes for sale",
@@ -32,12 +32,12 @@ const faqs = [
   {
     question: "What is the average home price in Marpole, Vancouver?",
     answer:
-      "The GVR MLS® HPI composite benchmark for Marpole is $1.07M (October 2026). Condos average around $669K. Townhouse and detached benchmarks vary widely with limited HPI coverage at the neighbourhood level. For a detailed pricing breakdown and current listings, contact Aparna Kapur at 604-612-7694 — she specializes in Vancouver's south-side neighbourhoods and can provide up-to-date market analysis.",
+      "The GVR MLS® HPI composite benchmark for Marpole is $1.04M (November 2026). Condos average around $636K. Townhouse and detached benchmarks vary widely with limited HPI coverage at the neighbourhood level. For a detailed pricing breakdown and current listings, contact Aparna Kapur at 604-612-7694 — she specializes in Vancouver's south-side neighbourhoods and can provide up-to-date market analysis.",
   },
   {
     question: "Is Marpole a good neighbourhood to buy in?",
     answer:
-      "Yes — Marpole is one of the best values on Vancouver's west side. At $1.07M benchmark, it is well below Oakridge ($1.40M), Kerrisdale ($1.92M), and South Cambie ($1.39M). The neighbourhood offers Canada Line access at Marine Drive station, a vibrant Marine Drive shopping corridor, generous parks like Marpole Park and Winona Park, and a community plan bringing new density and amenities. Its affordability relative to neighbouring west-side areas makes it a compelling choice for long-term appreciation.",
+      "Yes — Marpole is one of the best values on Vancouver's west side. At $1.04M benchmark, it is well below Oakridge ($1.37M), Kerrisdale ($1.77M), and South Cambie ($1.37M). The neighbourhood offers Canada Line access at Marine Drive station, a vibrant Marine Drive shopping corridor, generous parks like Marpole Park and Winona Park, and a community plan bringing new density and amenities. Its affordability relative to neighbouring west-side areas makes it a compelling choice for long-term appreciation.",
   },
   {
     question: "What transit is near Marpole?",
@@ -203,8 +203,8 @@ export default async function MarpolePage() {
                   family-friendly interior streets.
                 </p>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  At $1.07M benchmark, Marpole is well below Oakridge ($1.40M),
-                  Kerrisdale ($1.92M), and South Cambie ($1.39M). With Marine
+                  At $1.04M benchmark, Marpole is well below Oakridge ($1.37M),
+                  Kerrisdale ($1.77M), and South Cambie ($1.37M). With Marine
                   Drive SkyTrain, proximity to YVR, and growing shops and
                   restaurants, it is attracting savvy buyers and investors.
                 </p>
@@ -286,17 +286,17 @@ export default async function MarpolePage() {
                     {
                       type: "Condominiums",
                       range: "$450K - $850K",
-                      desc: "Modern low-rise and mid-rise units, many walkable to Marine Drive SkyTrain. GVR benchmark: $669K. Popular with first-time buyers and investors.",
+                      desc: "Modern low-rise and mid-rise units, many walkable to Marine Drive SkyTrain. GVR benchmark: $636K. Popular with first-time buyers and investors.",
                     },
                     {
                       type: "Townhomes",
                       range: "$1.2M - $1.8M",
-                      desc: "Newer developments along Cambie and Granville. GVR benchmark: $1.35M. Popular with growing families.",
+                      desc: "Newer developments along Cambie and Granville. GVR benchmark: $1.37M. Popular with growing families.",
                     },
                     {
                       type: "Detached Homes",
                       range: "$1.8M - $3.0M+",
-                      desc: "Character bungalows to newer custom builds. GVR benchmark: $1.93M. Lot sizes often generous compared to other west-side areas.",
+                      desc: "Character bungalows to newer custom builds. GVR benchmark: $1.87M. Lot sizes often generous compared to other west-side areas.",
                     },
                   ].map((item) => (
                     <div
@@ -316,8 +316,8 @@ export default async function MarpolePage() {
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  GVR MLS® HPI composite benchmark: $1.07M (October 2026, -7.3%
-                  YoY). Strong value versus Oakridge ($1.40M) and Kerrisdale
+                  GVR MLS® HPI composite benchmark: $1.04M (November 2026, -9.2%
+                  YoY). Strong value versus Oakridge ($1.37M) and Kerrisdale
                   ($1.92M). Improving amenities and transit make it one of the
                   most-watched neighborhoods among investors.
                 </p>

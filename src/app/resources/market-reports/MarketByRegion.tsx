@@ -30,6 +30,54 @@ type MonthEntry = {
 
 const monthlyData: MonthEntry[] = [
   {
+    month: "November",
+    year: "2026",
+    neighbourhoods: [
+      {
+        name: "Oakridge",
+        detached: "$2.86M",
+        townhome: "$1.46M",
+        condo: "$916K",
+        href: "/neighborhoods/oakridge",
+      },
+      {
+        name: "Marpole",
+        detached: "$1.87M",
+        townhome: "$1.37M",
+        condo: "$636K",
+        href: "/neighborhoods/marpole",
+      },
+      {
+        name: "South Cambie",
+        detached: "$4.55M",
+        townhome: "$1.41M",
+        condo: "$963K",
+        href: "/neighborhoods/south-cambie",
+      },
+      {
+        name: "Riley Park",
+        detached: "$2.06M",
+        townhome: "$1.11M",
+        condo: "$1.01M",
+        href: "/neighborhoods/riley-park",
+      },
+      {
+        name: "Kerrisdale",
+        detached: "$2.59M",
+        townhome: "$1.45M",
+        condo: "$934K",
+        href: "/neighborhoods/kerrisdale",
+      },
+      {
+        name: "Cambie Corridor",
+        detached: "$2.85M",
+        townhome: "$1.52M",
+        condo: "$966K",
+        href: "/neighborhoods/cambie-corridor",
+      },
+    ],
+  },
+  {
     month: "October",
     year: "2026",
     neighbourhoods: [
@@ -2101,7 +2149,7 @@ export default function MarketByRegion() {
                 {activeRegion.name}
               </h3>
               <p className="text-sm text-warm-500">
-                Benchmark prices, Jul 2023 &ndash; Jun 2026
+                Benchmark prices, Jun 2023 &ndash; Nov 2026
               </p>
             </div>
             <button

@@ -16,7 +16,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Oakridge Vancouver Homes for Sale | Prices & Area Guide",
   description:
-    "Oakridge homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.40M, -7.1% year over year, plus schools, transit, and local detail.",
+    "Oakridge homes for sale in Vancouver. MLS\u00ae HPI benchmark $1.37M, -7.8% year over year, plus schools, transit, and local detail.",
   keywords: [
     "Oakridge Vancouver real estate",
     "Oakridge homes for sale",
@@ -36,7 +36,7 @@ const faqs = [
   {
     question: "How much does a home cost in Oakridge Vancouver?",
     answer:
-      "GVR MLS\u00ae HPI benchmarks (October 2026): condos $977K, townhomes $1.43M, detached $3.25M. Composite benchmark: $1.40M. Prices vary by size, condition, and proximity to SkyTrain and Oakridge Park.",
+      "GVR MLS\u00ae HPI benchmarks (November 2026): condos $916K, townhomes $1.46M, detached $2.86M. Composite benchmark: $1.37M. Prices vary by size, condition, and proximity to SkyTrain and Oakridge Park.",
   },
   {
     question: "What is the Oakridge Park redevelopment?",
@@ -391,17 +391,17 @@ export default async function OakridgePage() {
                     {
                       type: "Condominiums",
                       range: "$600K - $1.2M",
-                      desc: "Modern units near SkyTrain and Oakridge Park. GVR benchmark: $977K. Popular with first-time buyers and investors.",
+                      desc: "Modern units near SkyTrain and Oakridge Park. GVR benchmark: $916K. Popular with first-time buyers and investors.",
                     },
                     {
                       type: "Townhomes",
                       range: "$1.3M - $1.9M",
-                      desc: "Multi-level homes with more space. GVR benchmark: $1.43M. Popular with young families.",
+                      desc: "Multi-level homes with more space. GVR benchmark: $1.46M. Popular with young families.",
                     },
                     {
                       type: "Detached Homes",
                       range: "$2.5M - $4.5M+",
-                      desc: "Established streets. GVR benchmark: $3.25M. Many mid-century homes with renovation potential or newer builds.",
+                      desc: "Established streets. GVR benchmark: $2.86M. Many mid-century homes with renovation potential or newer builds.",
                     },
                   ].map((item) => (
                     <div
@@ -421,7 +421,7 @@ export default async function OakridgePage() {
                   ))}
                 </div>
                 <p className="text-warm-600 leading-relaxed mb-4">
-                  GVR MLS® HPI composite benchmark: $1.40M (October 2026, -7.1%
+                  GVR MLS® HPI composite benchmark: $1.37M (November 2026, -7.8%
                   YoY). Long-term appreciation driven by transit investment, the
                   Oakridge Park project, and central location.
                 </p>
@@ -739,11 +739,11 @@ export default async function OakridgePage() {
                       </svg>
                     </summary>
                     <div className="px-6 pb-5 text-sm text-warm-600 leading-relaxed border-t border-warm-200 pt-4">
-                      As of October 2026, the GVR MLS® HPI composite benchmark
+                      As of November 2026, the GVR MLS® HPI composite benchmark
                       price in Oakridge is{" "}
-                      <strong className="text-teal-900">$1.40M</strong>. Broken
-                      down: condos average around $977K, townhomes $1.43M, and
-                      detached homes $3.25M. Prices vary based on proximity to
+                      <strong className="text-teal-900">$1.37M</strong>. Broken
+                      down: condos average around $916K, townhomes $1.46M, and
+                      detached homes $2.86M. Prices vary based on proximity to
                       SkyTrain stations, Oakridge Park, and lot size. For a
                       personalized market assessment, contact{" "}
                       <strong className="text-teal-900">Aparna Kapur</strong> at{" "}
@@ -1026,7 +1026,7 @@ export default async function OakridgePage() {
                 name: "What is the average home price in Oakridge, Vancouver?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "As of October 2026, the GVR MLS® HPI composite benchmark price in Oakridge is $1.40M. Condos average around $977K, townhomes $1.43M, and detached homes $3.25M. For a personalized market assessment, contact Aparna Kapur at 604-612-7694.",
+                  text: "As of November 2026, the GVR MLS® HPI composite benchmark price in Oakridge is $1.37M. Condos average around $916K, townhomes $1.46M, and detached homes $2.86M. For a personalized market assessment, contact Aparna Kapur at 604-612-7694.",
                 },
               },
               {

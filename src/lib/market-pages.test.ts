@@ -62,7 +62,7 @@ describe("getMarketPage", () => {
 
   it("states the benchmark, the direction, and the comparison in the summary", () => {
     const page = getMarketPage("kitsilano", "apartment")!;
-    expect(page.summary).toContain("$683K");
+    expect(page.summary).toContain("$680K");
     expect(page.summary).toContain("Kitsilano");
     // The comparison is the reason the page exists.
     expect(page.summary).toContain("Metro Vancouver");
