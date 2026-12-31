@@ -33,6 +33,167 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "bc-property-tax-deferment-interest-rate-2026-2027",
+    title: "Deferring Property Tax in BC Costs More on 2026 Bills: The New Rate, Who Qualifies and What Could Change",
+    seoTitle: "BC Property Tax Deferment: The New Rate and Who Qualifies",
+    excerpt:
+      "BC now charges prime plus 2%, compounded monthly, on property tax deferred for 2026 and later. Who can apply, what it adds up to, and what may change.",
+    date: "December 2026",
+    datePublished: "2026-12-30",
+    dateModified: "2026-12-30",
+    category: "Market Analysis",
+    readTime: "~8 min read",
+    image: "/images/blog/bc-property-tax-deferment-interest-rate-2026-2027.webp",
+    imageAlt: "Vancouver City Hall's clock tower with red hour markers and a Canadian flag flying above it, under a cloudy sky in December 2026",
+    imageCredit: {
+      author: "W. Violette",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+      source: "https://commons.wikimedia.org/wiki/File:Vancouver_City_Hall_December_2026.jpg",
+    },
+    content: `Deferring property tax in BC costs more than it used to. The Province charges interest at prime plus 2%, compounded monthly, on taxes deferred for 2026 and later. Taxes deferred for 2025 and earlier keep the old terms, which are simple interest at prime minus 2% for the regular program and at prime for families with children. In November, the Premier told the new finance minister to restore the earlier terms for seniors, and the letter gave no date.
+
+I'm Aparna Kapur with Oakwyn Realty, and I work with owners and buyers on Vancouver's West Side and the North Shore. A deferred tax bill is a loan registered against the home, so it has to be dealt with when the home is sold or refinanced. This post sets out what the Province has published about the new rate, who can apply, and what could change in 2027.
+
+I'm a realtor, and I'm not a lawyer or an accountant. I'm reporting the published rates and rules here. Please take questions about your own situation to your accountant, your lawyer or the Province's tax deferment office.
+
+## What changed
+
+| Term | Taxes deferred for 2025 and earlier | Taxes deferred for 2026 and later |
+|---|---|---|
+| Regular program | Prime minus 2% | Prime plus 2% |
+| Families with children program | Prime | Prime plus 2% |
+| Type of interest | Simple | Compounded monthly |
+| Rate is set | April 1 and October 1 | January 1, April 1, July 1 and October 1 |
+
+The change was part of the February 2026 provincial budget. The Province lists the rate on 2026 taxes as 6.45% in all four quarters of 2026. For balances from 2025 and earlier, it lists 2.45% for the regular program and 4.45% for families with children, from October 1, 2026 to March 31, 2027.
+
+The rate for January to March 2027 depends on where prime stood on December 15, 2026. BC's regulation ties each quarter's rate to the prime rate of the government's main bank on the 15th of the month before. Canada News Media reported that Canada's big banks raised prime to 4.95% on December 10. If the government's bank was at the same rate on December 15, two points above it works out to 6.95%. The Province had not posted the January rate as of December 30, 2026, so check its rates page for the current figure.
+
+## What the interest adds up to
+
+This table shows the interest on one deferred tax bill of $5,000. It is arithmetic only. It holds the 2026 rates steady for the whole period, leaves out program fees, and rounds to the nearest dollar. Actual rates will move.
+
+| Time deferred | Old regular terms (2.45%, simple) | Old families terms (4.45%, simple) | New terms (6.45%, compounded monthly) |
+|---|---|---|---|
+| 1 year | $123 | $223 | $332 |
+| 5 years | $613 | $1,113 | $1,897 |
+| 10 years | $1,225 | $2,225 | $4,513 |
+
+An owner who defers every year adds a new bill to the balance each time. The regular program also has a $60 fee for the first application and a $10 fee for each yearly renewal. The families with children program has no fees.
+
+## Who can apply
+
+| Requirement | Regular program | Families with children program |
+|---|---|---|
+| Who it is for | Owners 55 or older during the year, surviving spouses of any age, and people with disabilities | Parents, stepparents and others financially supporting a child |
+| Minimum equity | 25% of the BC Assessment value | 15% of the BC Assessment value |
+
+The child can be under 18. An owner's own child or stepchild of any age can also count if they are attending college, university or another educational institution, or have a qualifying disability.
+
+For both programs, the Province says the applicant must:
+
+- Be a Canadian citizen or permanent resident
+- Have lived in BC for at least one year before applying
+- Live in the home as their principal residence
+- Have paid all property taxes, utility fees, penalties and interest from earlier years
+
+Cottages, second homes and rental homes are not eligible. If a home has more than one registered owner, each owner has to agree.
+
+## If you already defer
+
+The higher rate does not apply to taxes deferred for 2025 and earlier. Those balances stay on simple interest at the old rates.
+
+Automatic renewal is the part to check. The Province says that owners registered for it will have taxes for 2026 and later years deferred on the new terms unless they opt out. Owners can opt out at any time through eTaxBC or by calling 1-888-355-2700. Opting out does not mean repaying the earlier loans right away, but the current year's taxes then have to be paid by the due date.
+
+When an owner makes a payment on the loan, the Province applies it to the oldest debt from 2026 and later first, and then to debt from before 2026.
+
+## How it works in Vancouver
+
+Vancouver bills property tax twice a year, and the Province has separate instructions for City of Vancouver owners who are new to the program. It describes two options:
+
+- Pay the advance bill by its due date, then apply to defer the main bill.
+- Leave the advance bill unpaid, pay the City's 5% late penalty, then apply to defer both amounts after the main notice arrives.
+
+The advance bill for 2027 is due February 2, and the main bill is due July 5. The City says owners in the program should receive an advance notice showing zero.
+
+The Empty Homes Tax can't be deferred through this program, and neither can current-year utility fees. The home owner grant still has to be claimed every year, even with automatic renewal.
+
+## If you plan to sell, refinance or change who is on title
+
+The Province places a lien, which is a legal claim, on the title of a home with deferred taxes. It says the loan has to be repaid in full when an owner:
+
+- Sells the property
+- Refinances it
+- Subdivides it
+- Adds someone other than a spouse to the title
+- Removes a registered owner who has not died
+
+The Province asks owners whose home is listed, or who are thinking of selling, to contact the deferment office to find out if they are eligible to defer. It also says it can take several weeks for the lien to come off after the loan is paid. Owners with a mortgage or line of credit are told to speak with their lender before applying, because some lenders may not allow deferment.
+
+## What could change in 2027
+
+Premier Lorne Doerkson's mandate letter to Finance Minister Peter Milobar, dated November 24, 2026, includes this instruction: "Restore the seniors' property tax deferral terms so seniors are not taxed out of their homes and can stay in their communities." That line does not give a date, and it does not mention families with children.
+
+In a Vancouver Sun column on December 29, Michael Geller wrote that he expects the interest rate to be reduced in February's budget, and that income testing might be introduced. That is a columnist's forecast. As of December 30, 2026, the Province's website still listed prime plus 2%.
+
+## Dates to know
+
+- **December 31, 2026:** Last day to apply to defer 2026 taxes. The Province does not accept applications for a tax year after December 31 of that year.
+- **January 1, 2027:** The rate is reset for January to March.
+- **February 2, 2027:** Vancouver's advance property tax is due.
+- **May 1, 2027:** Applications open for 2027 taxes. The Province accepts them from May 1 to December 31 each year.
+- **July 5, 2027:** Vancouver's main property tax is due. The City says this is also the last day to complete a deferment application or renewal without a 5% penalty on the unpaid balance.
+
+Other municipalities set their own due dates. An owner who applies after the due date still has to pay any late penalty.
+
+## Questions to take to your accountant, lender or the deferment office
+
+- **Owners 55 or older:** How does this rate compare with the other ways I could pay the bill?
+- **Families with children:** How long would we defer, and what would the balance be if rates go up?
+- **Owners with automatic renewal:** Am I registered for it, and do I want 2027 taxes deferred on the current terms?
+- **Owners with a home assessed above $3 million:** Does deferment cover the additional school tax? The Province's program pages don't mention that tax by name.
+- **Owners planning to sell or refinance:** What is my payout amount, and how long will it take to clear the lien?
+
+## FAQ
+
+**Does the new rate apply to taxes I deferred years ago?** No. The Province says taxes deferred for 2025 and earlier stay on simple interest at the old rates.
+
+**Is the program based on income?** The Province's eligibility page does not list an income test. It looks at age or family situation, residency, principal residence and equity.
+
+**When does interest start?** On the date the property tax is due or the date you apply, whichever is later.
+
+**Can I pay the loan back early?** Yes. The Province says owners can repay all or part of it at any time.
+
+**Can I defer tax on a rental or a second home?** No. The home has to be your principal residence.
+
+If you have deferred taxes and are thinking about selling, or you want to know what your home could sell for before you decide, call or text me at **604-612-7694**, or reach me through [aparnakapur.com/contact](/contact).
+
+Aparna Kapur is a licensed realtor with Oakwyn Realty (BCFSA licence RE611721), focused on Oakridge, Vancouver's south side, and buyers across downtown and the North Shore. Aparna is not a lawyer or an accountant. This post is a general report on the sources below as of December 30, 2026. It is not legal, tax, or investment advice, and it does not cover every rule or exemption. Rates and rules can change. Speak with your own accountant or lawyer before you act on anything here.
+
+**Sources:**
+
+- [Province of BC, Interest and fees for property tax deferment](https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program/tax-deferment-interest-fees)
+- [Province of BC, Current and previous property tax deferment interest rates](https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program/tax-deferment-interest-fees/current-previous-rates)
+- [Province of BC, Property tax deferment program eligibility](https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program/eligibility)
+- [Province of BC, Before you apply for the property tax deferment program](https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program/before-you-apply)
+- [Province of BC, Property tax deferment instructions for City of Vancouver residents](https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program/before-you-apply/city-of-vancouver-residents)
+- [Province of BC, Repaying your property tax deferment loan](https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program/repaying-deferment-loan)
+- [BC Laws, B.C. Reg. 76/2026, Interest Rate Regulation amendment (May 5, 2026)](https://www.bclaws.gov.bc.ca/civix/document/id/bcgaz2/bcgaz2/v69n08_76-2026)
+- [Office of the Premier, mandate letter to the Minister of Finance (Nov 24, 2026)](https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_peter_milobar.pdf)
+- [Harry Miller, Canada News Media, "Big banks raise prime rate to 4.95% after Bank of Canada hike" (Dec 13, 2026)](https://canadanewsmedia.ca/big-banks-raise-prime-rate-4-95-bank-of-canada-hike)
+- [Michael Geller, Vancouver Sun via Yahoo News Canada, "2027 looks like an uncertain year for Metro Vancouver's real estate scene" (Dec 29, 2026)](https://ca.news.yahoo.com/michael-geller-2027-looks-uncertain-130000891.html)
+- [Glenda Luymes, Vancouver Sun via Yahoo News Canada, "Do you defer your property taxes in B.C.? The cost just went up" (Feb 2026)](https://ca.news.yahoo.com/defer-property-taxes-b-c-140028798.html)
+- [City of Vancouver, Tax deferment program](https://vancouver.ca/home-property-development/defer-your-taxes.aspx)
+- [City of Vancouver, Tax deadlines and penalties](https://vancouver.ca/home-property-development/deadlines-and-penalties.aspx)
+
+**Related reading:**
+
+- [$3M+ Home Sales Fell 17% in Greater Vancouver. Is This the Move-Up Window for West Side and West Van Families?](/resources/blog/vancouver-luxury-home-sales-2026-west-side-west-vancouver)
+- [What Does a Realtor Cost in BC? Vancouver Commissions Explained](/resources/blog/what-does-a-realtor-cost-in-bc-commissions-explained)
+- [First-Time Home Buyer Programs in BC: Your Complete 2026 Guide](/resources/blog/first-time-buyer-programs-bc-2026)`,
+  },
+  {
     slug: "how-low-can-a-buyer-offer-vancouver-2027",
     title: "How Low Can a Buyer Offer in 2027? What Vancouver Sale Prices Show",
     seoTitle: "How Low Can You Offer on a Vancouver Home in 2027?",
