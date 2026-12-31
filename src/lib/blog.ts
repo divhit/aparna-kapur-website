@@ -33,6 +33,154 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "how-low-can-a-buyer-offer-vancouver-2027",
+    title: "How Low Can a Buyer Offer in 2027? What Vancouver Sale Prices Show",
+    seoTitle: "How Low Can You Offer on a Vancouver Home in 2027?",
+    excerpt:
+      "How far below asking Metro Vancouver homes have sold, how buyers can back up a low offer, and how sellers can answer one, with BCFSA's guidance on offers.",
+    date: "December 2026",
+    datePublished: "2026-12-30",
+    dateModified: "2026-12-30",
+    category: "Buying",
+    readTime: "~7 min read",
+    image: "/images/blog/how-low-can-a-buyer-offer-vancouver-2027.webp",
+    imageAlt: "Row of Vancouver Special houses with brick fronts, upper balconies and a low concrete-block fence at dusk",
+    imageCredit: {
+      author: "Jason V",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+      source: "https://commons.wikimedia.org/wiki/File:Vancouver_spcials_01.jpg",
+    },
+    content: `A buyer can offer any price, and a seller can say no to any price. BC Financial Services Authority (BCFSA), the provincial real estate regulator, sets no minimum in its guides to making and receiving offers. What the sales data can show is where deals end up. HouseSigma counted 15,192 Metro Vancouver homes sold in the first half of 2026, and 2,381 of them, fewer than one in six, reached their final asking price or better. For homes that took 57 days or more to sell, the typical sale closed 4.14% below the final asking price.
+
+I'm Aparna Kapur with Oakwyn Realty, and I work with buyers and owners on Vancouver's West Side, the south side and the North Shore. This post looks at low offers from both sides, using published sales figures and BCFSA's guidance.
+
+## What the experts told CBC
+
+In CBC's 2027 housing outlook, published December 29, Tom Davidoff of UBC's Sauder School of Business recommended low bids. "I would make bids on places that might seem a little offensive to the seller," he said, adding, "hopefully, you get to negotiate a bit. And if not, you've got many other choices."
+
+Realtor Steve Saretsky, who is also with Oakwyn Realty, told CBC that home sales are at a multi-decade low. He said buyers often wait until open houses get busy again, and by then "it's kind of too late to negotiate typically."
+
+The article does not quote a percentage from either of them.
+
+## How far below asking homes have sold
+
+HouseSigma, a brokerage that publishes sales data, grouped sales from January to June 2026 by how long each home had been listed. The gap is the median, so half of the homes in each row sold for a bigger discount and half for a smaller one.
+
+| Days listed before it sold | Sold at asking or higher | Median gap from final asking price |
+|---|---|---|
+| 1 to 7 | 34.9% | 1.07% below ($9,800) |
+| 8 to 14 | 17.8% | 2.41% below ($20,000) |
+| 15 to 21 | 9.6% | 3.08% below ($25,000) |
+| 22 to 28 | 7.0% | 3.39% below ($29,900) |
+| 29 to 56 | 7.0% | 3.57% below ($30,500) |
+| 57 or more | 6.7% | 4.14% below ($37,400) |
+
+These figures have limits:
+
+- They compare the sale price with the final asking price. HouseSigma says 24.3% of the homes had already cut their price before selling, so the drop from the first asking price was larger for those.
+- They only include homes that sold. Listings that expired or were withdrawn are left out.
+- They show where negotiations ended. They don't show how low the first offer was.
+- They cover the whole region and stop in June.
+
+## Where buyers have more room
+
+Greater Vancouver REALTORS (GVR) publishes a sales-to-active listings ratio, which compares the month's sales with the homes for sale. GVR says prices tend to face downward pressure when the ratio stays below 12% for a sustained period, and upward pressure when it is above 20% for several months.
+
+| Metro Vancouver, November 2026 | Detached | Attached | Apartment |
+|---|---|---|---|
+| Sales-to-active listings ratio | 9.9% | 13.5% | 14.0% |
+| Average days on market | 60 | 43 | 46 |
+| Benchmark price | $1,767,800 | $986,000 | $663,600 |
+| Change from November 2025 | Down 6.7% | Down 6.8% | Down 6.7% |
+
+There were 14,639 homes for sale across the region in November, 25.4% above the 10-year seasonal average. By this measure, buyers of detached homes have the most room. A single building or street can look very different from the regional average, so recent sales nearby matter more than this table when you choose a number.
+
+## What the assessed value tells you
+
+Values on the 2026 BC Assessment notices are from July 1, 2025. Zealty.ca compared 24,426 home sales in Metro Vancouver and the Fraser Valley from January 1 to October 25, 2026 with those values, and 18,168 of them, about three in four, sold for less. The typical sale was 4.6% under. Business Examiner reported the figures on November 2, citing the Vancouver Sun.
+
+New assessment notices arrive in January, with values as of July 1, 2026. A listing priced under its assessment may still be priced above what similar homes are selling for now.
+
+## How to back up a low offer
+
+A low number that comes with reasons gives the seller something to answer. Useful things to bring:
+
+- **Recent sales:** Use sold prices for similar homes nearby, as recent as possible. Asking prices on other listings show competition, not value.
+- **The listing history:** Look at how long the home has been listed, any price cuts, and whether it was taken off the market and listed again. HouseSigma's count of price cuts misses homes that were relisted at a lower price.
+- **The cost of repairs:** Contractor quotes or an inspection report show the seller where your number came from.
+- **Terms that suit the seller:** Completion and possession dates can matter as much as price to someone who has already bought their next home.
+- **Financing you have checked:** The Bank of Canada raised its policy rate to 2.75% on December 9, and its next decision is January 27, 2027. Ask your lender or broker what you can borrow and how long your rate is held.
+
+BCFSA says that fewer subject clauses make a buyer look more serious and improve the chance of acceptance. It also says that subject-free offers come with several risks. Its examples of subjects include financing, a building inspection and a review of strata documents. Whether to leave one out is a question for your lender, inspector and lawyer.
+
+## What BCFSA says about offers
+
+**The seller should hear about it.** BCFSA says a seller's agent must tell the seller about all offers. Its practice guidance has one exception, which is when the seller has given written instructions not to present particular types of offers. Your agent can ask whether that applies.
+
+**The seller can ignore it.** A seller can accept, reject, counter or not reply at all. If the deadline in the offer passes, BCFSA says it is as if the offer was rejected.
+
+**A counter-offer ends the original.** If the seller changes anything, BCFSA treats the first offer as rejected and the change as a new offer. The seller can't go back and accept the original.
+
+**What you say can reach the seller.** BCFSA says a seller's agent has to tell the seller if the agent knows that a buyer will pay more. A buyer's agent must not disclose that unless the buyer says to. Keep your top number for your own agent, including at open houses.
+
+**An accepted offer still counts.** Once both sides sign, it is a binding contract, even with subjects. Most BC home buyers have three business days to cancel, and it costs 0.25% of the price, which is $2,500 on a $1,000,000 purchase. That right does not apply to some sales, including homes on leased land and court-ordered sales.
+
+## If you are the seller
+
+You don't have to accept a low offer or counter it. Four things to look at before you turn it down:
+
+- **How long the home has been listed:** In HouseSigma's data, the share of homes that sold at asking or higher fell from 34.9% in the first week to 9.6% by the third.
+- **What the offer is based on:** If the buyer included recent sales, compare them with the ones used to set your price.
+- **The whole offer:** Dates, deposit, subjects and financing all affect what the offer is worth to you.
+- **What a counter-offer would do:** It can keep the buyer talking, and it also ends their first offer. BCFSA recommends putting a time limit on a written counter-offer and countering only one offer at a time.
+
+Gary Serra, another Oakwyn realtor, told the Vancouver Sun this fall: "The market doesn't care what a seller paid; the buyer cares what the comps are saying right now, today." Comps are recent sales of similar homes.
+
+## When a low offer is less likely to work
+
+- The home was listed within the past week or two. In HouseSigma's figures, more than a third of the homes that sold in their first week went for asking or higher.
+- Other buyers are making offers. BCFSA says a seller can pick the best offer and reject yours without giving you a chance to improve it.
+- The price is already in line with recent sales. The seller then has little reason to take less.
+
+BCFSA says sellers don't have to disclose that other offers exist, but they are not permitted to lie about it. Your agent can ask before you write yours.
+
+## FAQ
+
+**Is there a minimum offer in BC?** BCFSA's buyer and seller guides don't set one. A seller doesn't have to accept, counter or reply.
+
+**How far below asking do Vancouver homes sell?** In HouseSigma's figures for the first half of 2026, the median ran from 1.07% below for homes that sold within a week to 4.14% below for homes that took 57 days or more. Those figures cover all of Metro Vancouver.
+
+**Can I offer the assessed value?** Yes, but the assessment reflects the market on July 1 of the year before. Recent sales of similar homes are a better guide.
+
+**Does the seller have to counter my offer?** No. BCFSA says a seller has no obligation to accept an offer or make a counter-offer.
+
+**Can I back out if my low offer is accepted?** For most homes in BC you can cancel within three business days for a fee of 0.25% of the price. Speak with a lawyer before you rely on it.
+
+If you have a home in mind, I can pull its listing history and the recent sales around it before you choose a number. If you are selling and a low offer has come in, I can go through it with you. Call or text me at **604-612-7694**, or reach me through [aparnakapur.com/contact](/contact).
+
+Aparna Kapur is a licensed realtor with Oakwyn Realty (BCFSA licence RE611721), focused on Oakridge, Vancouver's south side, and buyers across downtown and the North Shore. Aparna is not a lawyer or an accountant. This post is general information based on the sources below as of December 30, 2026. It is not legal, tax, or investment advice, and it does not predict what any home will sell for. Speak with your own lawyer, lender or accountant before you act on anything here.
+
+**Sources:**
+
+- [CBC via Yahoo News Canada, "New government, buyer's market: B.C. housing experts look ahead to real estate in 2027" (Dec 29, 2026)](https://ca.news.yahoo.com/government-buyers-market-b-c-214708911.html)
+- [Joannah Connolly, HouseSigma, "Metro Vancouver homes listed for longer than a week stand little chance of getting asking price" (Jul 20, 2026)](https://housesigma.com/blog-en/metro-vancouver-homes-listed-for-longer-than-a-week-stand-little-chance-of-getting-asking-price/)
+- [Greater Vancouver REALTORS, "November home sales remain below historical averages in Metro Vancouver" (Dec 2, 2026)](https://gvrealtors.ca/news/november-home-sales-remain-below-historical-averages-in-metro-vancouver)
+- [Kelly Brooks, Business Examiner, "Three-quarters of Metro Vancouver homes sold below assessed value" (Nov 2, 2026)](https://businessexaminer.ca/real-estate/item/metro-vancouver-homes-sell-below-assessed-value/)
+- [BC Assessment, How BC Assessment works](https://info.bcassessment.ca/About-Us/how-bc-assessment-works)
+- [Bank of Canada, "Bank of Canada raises the policy rate by 25 basis points to 2¾%" (Dec 9, 2026)](https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/)
+- [BCFSA, Offers to Sellers](https://www.bcfsa.ca/public-resources/real-estate/buying-home/offers-sellers)
+- [BCFSA, Offers from Buyers](https://www.bcfsa.ca/public-resources/real-estate/selling-home/offers-buyers)
+- [BCFSA, Offers (practice resource for real estate professionals)](https://www.bcfsa.ca/industry-resources/real-estate-professional-resources/knowledge-base/practice-resources/offers)
+- [BCFSA, Home Buyer Rescission Period](https://www.bcfsa.ca/public-resources/real-estate/home-buyer-rescission-period)
+
+**Related reading:**
+
+- [Metro's $4.4B Unsold Condo Stock: What It Means on the Cambie Corridor](/resources/blog/metro-vancouver-unsold-condos-oakridge-cambie-2026)
+- [What Does a Realtor Cost in BC? Vancouver Commissions Explained](/resources/blog/what-does-a-realtor-cost-in-bc-commissions-explained)
+- [First-Time Home Buyer Programs in BC: Your Complete 2026 Guide](/resources/blog/first-time-buyer-programs-bc-2026)`,
+  },
+  {
     slug: "kitsilano-beach-2158-west-1st-hotel-rental-tower",
     title: "A 26-Storey Hotel and Rental Tower Near Kits Beach: What Changed at 2158 West 1st",
     seoTitle: "Kits Beach Hotel and Rental Tower: 2158 West 1st Explained",
